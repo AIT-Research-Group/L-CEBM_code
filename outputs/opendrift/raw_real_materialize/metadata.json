@@ -1,0 +1,3007 @@
+{
+  "runner": "OpenDriftLeewayRunner",
+  "opendrift_installed": true,
+  "forcing_source": "local_environment_files",
+  "cases": [
+    {
+      "case_id": 0,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00000.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00000_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 1,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00001.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00001_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 2,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00002.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00002_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 3,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00003.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00003_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 4,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00004.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00004_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 5,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00005.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00005_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 6,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00006.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00006_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 7,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00007.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00007_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 8,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00008.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00008_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 9,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00009.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00009_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 10,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00010.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00010_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 11,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00011.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00011_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 12,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00012.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00012_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 13,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00013.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00013_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 14,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00014.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00014_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 15,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00015.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00015_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 16,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00016.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00016_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 17,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00017.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00017_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 18,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00018.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00018_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 19,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00019.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00019_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 20,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00020.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00020_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 21,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00021.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00021_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 22,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00022.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00022_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 23,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00023.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00023_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 24,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00024.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00024_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 25,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00025.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00025_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 26,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00026.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00026_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 27,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00027.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00027_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 28,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00028.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00028_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 29,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00029.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00029_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 30,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00030.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00030_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 31,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00031.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00031_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 32,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00032.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00032_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 33,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00033.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00033_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 34,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00034.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00034_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 35,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00035.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00035_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 36,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00036.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00036_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 37,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00037.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00037_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 38,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00038.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00038_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 39,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00039.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00039_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 40,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00040.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00040_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 41,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00041.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00041_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 42,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00042.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00042_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 43,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00043.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00043_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 44,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00044.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00044_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 45,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00045.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00045_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 46,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00046.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00046_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 47,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00047.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00047_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 48,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00048.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00048_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 49,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00049.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00049_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 50,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00050.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00050_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 51,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00051.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00051_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 52,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00052.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00052_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 53,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00053.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00053_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 54,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00054.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00054_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 55,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00055.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00055_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 56,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00056.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00056_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    },
+    {
+      "case_id": 57,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00057.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00057_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "person-in-water"
+    },
+    {
+      "case_id": 58,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00058.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00058_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "life-raft"
+    },
+    {
+      "case_id": 59,
+      "path": "outputs\\opendrift\\raw_real_materialize\\case_00059.nc",
+      "forcing_source": "local_environment_files",
+      "run_mode": "real_opendrift",
+      "failure_reason": null,
+      "time_coverage_ok": true,
+      "reader_summary": {
+        "current": {
+          "path": "data\\forcing\\current.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T12:00:00",
+          "time_end": "2024-01-02T12:00:00",
+          "covers_requested": true,
+          "variables": [
+            "water_u",
+            "water_v"
+          ]
+        },
+        "wind": {
+          "path": "outputs\\opendrift\\raw_real_materialize\\_normalized\\wind_case_00059_opendrift.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2024-01-01T00:00:00",
+          "time_end": "2024-01-02T23:00:00",
+          "covers_requested": true,
+          "variables": [
+            "u10",
+            "v10",
+            "x_wind",
+            "y_wind"
+          ]
+        },
+        "wave": {
+          "path": "data\\forcing\\wave.nc",
+          "exists": true,
+          "time_coord": "time",
+          "time_start": "2021-12-31T00:00:00",
+          "time_end": "2021-12-31T23:00:00",
+          "covers_requested": false,
+          "variables": [
+            "Tdir",
+            "Thgt",
+            "Tper"
+          ]
+        }
+      },
+      "object_category": "debris"
+    }
+  ]
+}

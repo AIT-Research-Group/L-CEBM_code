@@ -1,0 +1,30 @@
+method,method_dir,stage,seed,shift_e_km,shift_n_km,kappa80,kappa95
+B2 Leeway baseline,B2_leeway,,-,-0.332714,-0.438099,1.140000,1.150000
+B1 Constant velocity,B1_constant_velocity,,-,-0.782289,-0.479459,1.140000,1.180000
+B3 Deterministic Transformer,B3_deterministic,1,seed42,-0.066302,-0.271846,1.170000,1.130000
+B3 Deterministic Transformer,B3_deterministic,1,seed43,-0.015273,-0.260515,1.180000,1.140000
+B3 Deterministic Transformer,B3_deterministic,1,seed44,-0.115441,-0.299595,1.180000,1.140000
+L-CEBM,EA_lcebm,1,seed42,-0.514084,0.399096,1.250000,1.350000
+L-CEBM,EA_lcebm,1,seed43,-0.360378,-1.020662,1.210000,1.330000
+L-CEBM,EA_lcebm,1,seed44,-0.258049,-0.480400,1.250000,1.410000
+L-CEBM,EA_lcebm,2,seed42,-0.288874,-0.385698,1.060000,1.130000
+L-CEBM,EA_lcebm,2,seed43,0.263841,-0.663547,1.070000,1.100000
+L-CEBM,EA_lcebm,2,seed44,-0.394624,0.256530,1.140000,1.220000
+Gaussian latent,EB_gaussian,1,seed42,0.134711,-0.431868,1.180000,1.270000
+Gaussian latent,EB_gaussian,1,seed43,0.182734,-1.181958,1.240000,1.370000
+Gaussian latent,EB_gaussian,1,seed44,0.485692,-0.166052,1.180000,1.250000
+Gaussian latent,EB_gaussian,2,seed42,-0.396800,0.300617,0.990000,1.030000
+Gaussian latent,EB_gaussian,2,seed43,0.492184,0.099854,1.090000,1.080000
+Gaussian latent,EB_gaussian,2,seed44,0.241757,0.813138,0.980000,1.040000
+Dispersion head only,EC_dispersion_only,2,seed42,0.023595,0.210382,1.340000,1.320000
+Dispersion head only,EC_dispersion_only,2,seed43,-0.086029,-0.738019,1.270000,1.360000
+Dispersion head only,EC_dispersion_only,2,seed44,0.275945,0.120110,1.330000,1.490000
+Containment losses only,ED_losses_only,2,seed42,-0.704600,-0.126460,1.120000,1.260000
+Containment losses only,ED_losses_only,2,seed43,0.324598,0.673192,1.120000,1.170000
+Containment losses only,ED_losses_only,2,seed44,0.806163,-0.217118,1.130000,1.220000
+No physics baseline,EE_nophysics,1,seed42,-0.125418,0.625477,1.350000,1.440000
+No physics baseline,EE_nophysics,1,seed43,0.790989,1.337457,1.300000,1.370000
+No physics baseline,EE_nophysics,1,seed44,-0.681173,0.038370,1.270000,1.420000
+No physics baseline,EE_nophysics,2,seed42,0.271001,-0.264950,1.080000,1.140000
+No physics baseline,EE_nophysics,2,seed43,1.219839,0.996170,1.180000,1.260000
+No physics baseline,EE_nophysics,2,seed44,-0.699945,-0.220050,1.130000,1.220000

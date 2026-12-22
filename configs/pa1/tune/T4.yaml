@@ -1,0 +1,6 @@
+model:
+  spread_gain_xy_scale: 0.8
+  spread_gain_endpoint_scale: 6.0
+loss:
+  lambda_soft_poc: 2.0
+  lambda_cover_radius: 3.0

@@ -1,0 +1,4 @@
+loss:
+  lambda_soft_poc: 2.0
+  lambda_cover_radius: 3.0
+  cover_radius_oversize_weight: 0.02

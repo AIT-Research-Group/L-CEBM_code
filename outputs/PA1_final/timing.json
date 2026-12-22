@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "cpu": "x86_64",
+  "threads": 2,
+  "batch_scenarios": 4,
+  "warmup": 5,
+  "repeats": 20,
+  "statistic": "median seconds per call",
+  "EA_lcebm_K16": 0.04586668299998564,
+  "EA_lcebm_K128": 0.10435230250004679,
+  "EB_gaussian_K16": 0.03075487199998861,
+  "EB_gaussian_K128": 0.05542822550000892
+}

@@ -1,0 +1,10 @@
+{
+  "exp": "EB_gaussian",
+  "seed": 43,
+  "variant": "gaussian_latent",
+  "baseline_mode": "leeway_data",
+  "stage1_seconds": 115.1,
+  "stage1_best_epoch": 95,
+  "stage2_seconds": 64.0,
+  "stage2_best_epoch": 20
+}

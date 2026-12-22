@@ -1,0 +1,65 @@
+# PA1 common settings. Lengths in km (data/opendrift_v2). Fresh initialisation (no checkpoint_in).
+extends: default.yaml   # resolved relative to configs/ (loader uses path.parent.parent)
+seed: 42
+device: auto
+data:
+  source: opendrift
+  root: data/opendrift_v2
+  train_file: data/opendrift_v2/train.npz
+  val_file: data/opendrift_v2/val.npz
+  test_file: data/opendrift_v2/test.npz
+  mode: ensemble
+  past_len: 12
+  future_len: 84
+  dt: 900.0
+  state_dim: 6
+  env_dim: 13
+  object_dim: 4
+model:
+  variant: lb_ebm_full
+  baseline_mode: leeway_data
+  latent_dim: 16
+  num_samples: 16
+  num_waypoints: 4
+  use_cross_attention_ebm: true     # sampling energy == trained energy (unified, K2 fix)
+  residual_step_scale: 0.02
+  use_spread_head: false
+  spread_schedule_power: 1.5
+  spread_gain_xy_scale: 0.4         # km (was 400 m)
+  spread_gain_endpoint_scale: 3.0   # km (was 3000 m)
+ebm:
+  num_negative_samples: 16
+  gaussian_base: true       # tilted Gaussian prior (E5); sampler and objective share one energy
+physics:
+  use_leeway_db: false
+training:
+  mode: train_opendrift_only
+  checkpoint_in: null
+  batch_size: 4
+  epochs: 100
+  lr: 0.00035
+  weight_decay: 0.00001
+  grad_clip: 1.0
+  selection_metric: loss_energy_distance
+  selection_mode: min
+loss:
+  # kept terms (E9-E12); every other term switched off (K4-K6)
+  lambda_plan: 1.0
+  lambda_pred: 1.0          # L_mean (best-of-K to mean track)
+  lambda_rec: 0.2
+  lambda_bestk: 1.0         # L_Ch (bidirectional Chamfer)
+  lambda_energy_distance: 0.5
+  lambda_kl: 0.01
+  lambda_ebm: 0.1
+  lambda_energy_reg: 1.0    # kappa_reg; 1e-3 let energies saturate at +-1/kappa = +-1000 (G2 check)
+  lambda_mmd: 0.0
+  lambda_density: 0.0
+  lambda_phys: 0.0
+  lambda_map: 0.0
+  lambda_calib: 0.0
+  lambda_area: 0.0
+  lambda_soft_poc: 0.0
+  lambda_cover_radius: 0.0
+evaluation:
+  grid_size: 64
+  contour_levels: [0.5, 0.8, 0.95]

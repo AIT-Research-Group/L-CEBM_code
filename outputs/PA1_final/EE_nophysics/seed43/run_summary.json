@@ -1,0 +1,10 @@
+{
+  "exp": "EE_nophysics",
+  "seed": 43,
+  "variant": "lb_ebm_full",
+  "baseline_mode": "none",
+  "stage1_seconds": 164.1,
+  "stage1_best_epoch": 76,
+  "stage2_seconds": 94.0,
+  "stage2_best_epoch": 16
+}

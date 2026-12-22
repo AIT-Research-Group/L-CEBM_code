@@ -1,0 +1,8 @@
+{
+  "exp": "B3_deterministic",
+  "seed": 43,
+  "variant": "deterministic",
+  "baseline_mode": "leeway_data",
+  "stage1_seconds": 109.3,
+  "stage1_best_epoch": 69
+}

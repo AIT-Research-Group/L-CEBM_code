@@ -1,0 +1,145 @@
+{
+  "seed": 43,
+  "device": "auto",
+  "data": {
+    "root": "data/opendrift_v2",
+    "num_train": 2000,
+    "num_val": 400,
+    "num_test": 400,
+    "past_len": 12,
+    "future_len": 84,
+    "dt": 900.0,
+    "state_dim": 6,
+    "env_dim": 13,
+    "object_dim": 4,
+    "source": "opendrift",
+    "train_file": "data/opendrift_v2/train.npz",
+    "val_file": "data/opendrift_v2/val.npz",
+    "test_file": "data/opendrift_v2/test.npz",
+    "mode": "ensemble"
+  },
+  "model": {
+    "variant": "lb_ebm_full",
+    "hidden_dim": 128,
+    "transformer_layers": 3,
+    "transformer_heads": 4,
+    "transformer_ff_dim": 256,
+    "dropout": 0.1,
+    "latent_dim": 16,
+    "num_samples": 16,
+    "num_waypoints": 4,
+    "ebm_hidden_dim": 128,
+    "langevin_steps": 20,
+    "langevin_step_size": 0.05,
+    "langevin_noise_scale": 1.0,
+    "use_cross_attention_ebm": true,
+    "ebm_attn_heads": 4,
+    "baseline_mode": "none",
+    "residual_step_scale": 0.02,
+    "use_spread_head": true,
+    "spread_schedule_power": 1.5,
+    "spread_gain_xy_scale": 0.4,
+    "spread_gain_endpoint_scale": 3.0
+  },
+  "physics": {
+    "use_rk4": false,
+    "use_leeway_db": false,
+    "leeway_db_path": "../data/leeway_database.json"
+  },
+  "training": {
+    "batch_size": 4,
+    "epochs": 60,
+    "lr": 0.0002,
+    "weight_decay": 1e-05,
+    "grad_clip": 1.0,
+    "save_dir": "outputs/PA1_final/EE_nophysics/seed43/stage2",
+    "mode": "full_finetune",
+    "checkpoint_in": "outputs/PA1_final/EE_nophysics/seed43/stage1/best.pt",
+    "selection_metric": "loss_total",
+    "selection_mode": "min",
+    "log_dir": "outputs/PA1_final/EE_nophysics/seed43/stage2/logs",
+    "checkpoint_out": null
+  },
+  "loss": {
+    "lambda_plan": 1.0,
+    "lambda_pred": 1.0,
+    "lambda_kl": 0.01,
+    "lambda_ebm": 0.1,
+    "lambda_energy_reg": 1.0,
+    "lambda_phys": 0.0,
+    "lambda_map": 0.0,
+    "lambda_calib": 0.0,
+    "lambda_rec": 0.2,
+    "lambda_bestk": 1.0,
+    "lambda_energy_distance": 0.5,
+    "lambda_mmd": 0.0,
+    "lambda_density": 0.0,
+    "lambda_area": 0.0,
+    "lambda_soft_poc": 2.0,
+    "lambda_cover_radius": 3.0,
+    "soft_poc_levels": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "soft_poc_level_weights": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "soft_poc_margin": 0.03,
+    "soft_poc_temperature_ratio": 0.35,
+    "cover_radius_levels": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "cover_radius_level_weights": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "cover_radius_time_fractions": [
+      0.5,
+      0.75,
+      1.0
+    ],
+    "cover_radius_time_weights": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "cover_radius_slack_ratio": 0.02,
+    "cover_radius_oversize_weight": 0.02
+  },
+  "objective": {
+    "use_total_objective": true,
+    "use_posterior_encoder": true,
+    "use_lbebm_objective": true
+  },
+  "posterior": {
+    "hidden_dim": 128,
+    "use_future_trajectory_summary": true
+  },
+  "ebm": {
+    "detach_negative_samples": true,
+    "num_negative_samples": 16,
+    "langevin_steps": 20,
+    "langevin_step_size": 0.05,
+    "langevin_noise_scale": 1.0,
+    "latent_clamp": 5.0,
+    "gaussian_base": true
+  },
+  "logging": {
+    "log_energy_terms": true,
+    "log_objective_terms": true
+  },
+  "evaluation": {
+    "grid_size": 64,
+    "contour_levels": [
+      0.5,
+      0.8,
+      0.95
+    ]
+  }
+}

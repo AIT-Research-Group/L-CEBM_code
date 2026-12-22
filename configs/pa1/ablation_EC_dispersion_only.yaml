@@ -1,0 +1,4 @@
+# E-C: stage 2 with dispersion head only (no containment losses)
+loss:
+  lambda_soft_poc: 0.0
+  lambda_cover_radius: 0.0

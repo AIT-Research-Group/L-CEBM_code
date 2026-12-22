@@ -1,0 +1,12 @@
+# B3: deterministic Transformer baseline (z = 0, no latent sampling); trained on the mean track only.
+# Used with: --variant deterministic --stages 1 --overrides configs/pa1/B3_deterministic.yaml
+training:
+  selection_metric: loss_pred
+loss:
+  lambda_plan: 1.0
+  lambda_pred: 1.0
+  lambda_rec: 0.0
+  lambda_bestk: 0.0
+  lambda_energy_distance: 0.0
+  lambda_kl: 0.0
+  lambda_ebm: 0.0

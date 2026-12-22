@@ -1,0 +1,69 @@
+seed: 42
+device: auto
+data:
+  root: data/synthetic
+  num_train: 2000
+  num_val: 400
+  num_test: 400
+  past_len: 12
+  future_len: 24
+  dt: 300.0
+  state_dim: 6
+  env_dim: 6
+  object_dim: 4
+model:
+  variant: lb_ebm_full
+  hidden_dim: 128
+  transformer_layers: 3
+  transformer_heads: 4
+  transformer_ff_dim: 256
+  dropout: 0.1
+  latent_dim: 8
+  num_samples: 20
+  num_waypoints: 4
+  ebm_hidden_dim: 128
+  langevin_steps: 20
+  langevin_step_size: 0.05
+  langevin_noise_scale: 1.0
+  use_cross_attention_ebm: true
+  ebm_attn_heads: 4
+physics:
+  use_rk4: false
+  use_leeway_db: true
+  leeway_db_path: "../data/leeway_database.json"
+training:
+  batch_size: 64
+  epochs: 30
+  lr: 0.001
+  weight_decay: 0.00001
+  grad_clip: 1.0
+  save_dir: outputs/checkpoints
+loss:
+  lambda_plan: 1.0
+  lambda_pred: 1.0
+  lambda_kl: 0.01
+  lambda_ebm: 0.1
+  lambda_energy_reg: 0.001
+  lambda_phys: 0.1
+  lambda_map: 0.05
+  lambda_calib: 0.05
+objective:
+  use_total_objective: true
+  use_posterior_encoder: true
+  use_lbebm_objective: true
+posterior:
+  hidden_dim: 128
+  use_future_trajectory_summary: true
+ebm:
+  detach_negative_samples: true
+  num_negative_samples: 20
+  langevin_steps: 20
+  langevin_step_size: 0.05
+  langevin_noise_scale: 1.0
+  latent_clamp: 5.0
+logging:
+  log_energy_terms: true
+  log_objective_terms: true
+evaluation:
+  grid_size: 100
+  contour_levels: [0.5, 0.8, 0.95]

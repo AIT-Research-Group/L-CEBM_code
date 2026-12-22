@@ -1,0 +1,8 @@
+{
+  "exp": "ED_losses_only",
+  "seed": 44,
+  "variant": "lb_ebm_full",
+  "baseline_mode": "leeway_data",
+  "stage2_seconds": 99.4,
+  "stage2_best_epoch": 53
+}

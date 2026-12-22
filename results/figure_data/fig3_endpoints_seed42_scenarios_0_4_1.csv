@@ -1,0 +1,481 @@
+scenario_index,source,id,east_km,north_km
+0,L-CEBM stage 2 (seed 42),0,-37.72849,-33.51553
+0,L-CEBM stage 2 (seed 42),1,-35.75359,-30.70895
+0,L-CEBM stage 2 (seed 42),2,-39.17527,-27.53947
+0,L-CEBM stage 2 (seed 42),3,-38.65310,-32.90331
+0,L-CEBM stage 2 (seed 42),4,-32.92902,-29.65902
+0,L-CEBM stage 2 (seed 42),5,-36.17029,-26.90040
+0,L-CEBM stage 2 (seed 42),6,-35.11893,-27.83512
+0,L-CEBM stage 2 (seed 42),7,-28.76290,-24.11513
+0,L-CEBM stage 2 (seed 42),8,-45.91778,-44.15980
+0,L-CEBM stage 2 (seed 42),9,-42.18688,-28.59275
+0,L-CEBM stage 2 (seed 42),10,-43.32767,-27.27981
+0,L-CEBM stage 2 (seed 42),11,-39.05907,-31.06729
+0,L-CEBM stage 2 (seed 42),12,-38.85683,-23.57896
+0,L-CEBM stage 2 (seed 42),13,-46.59982,-36.45910
+0,L-CEBM stage 2 (seed 42),14,-47.24628,-27.90095
+0,L-CEBM stage 2 (seed 42),15,-38.73255,-23.22539
+0,L-CEBM stage 2 (seed 42),16,-45.53617,-24.01476
+0,L-CEBM stage 2 (seed 42),17,-46.94382,-33.18726
+0,L-CEBM stage 2 (seed 42),18,-42.71569,-32.14523
+0,L-CEBM stage 2 (seed 42),19,-38.68501,-30.17866
+0,L-CEBM stage 2 (seed 42),20,-38.08077,-26.47629
+0,L-CEBM stage 2 (seed 42),21,-40.34410,-33.88186
+0,L-CEBM stage 2 (seed 42),22,-36.58430,-23.11289
+0,L-CEBM stage 2 (seed 42),23,-36.07103,-20.93493
+0,L-CEBM stage 2 (seed 42),24,-39.91960,-29.88313
+0,L-CEBM stage 2 (seed 42),25,-42.94173,-39.08077
+0,L-CEBM stage 2 (seed 42),26,-38.27721,-25.23100
+0,L-CEBM stage 2 (seed 42),27,-37.83610,-25.23124
+0,L-CEBM stage 2 (seed 42),28,-32.70401,-23.44780
+0,L-CEBM stage 2 (seed 42),29,-41.89902,-28.71658
+0,L-CEBM stage 2 (seed 42),30,-37.72023,-29.70059
+0,L-CEBM stage 2 (seed 42),31,-36.33563,-30.60568
+0,L-CEBM stage 2 (seed 42),32,-36.41765,-26.23649
+0,L-CEBM stage 2 (seed 42),33,-35.53245,-25.39797
+0,L-CEBM stage 2 (seed 42),34,-43.03802,-32.49544
+0,L-CEBM stage 2 (seed 42),35,-43.30741,-33.88053
+0,L-CEBM stage 2 (seed 42),36,-39.62590,-37.63234
+0,L-CEBM stage 2 (seed 42),37,-39.49287,-34.93786
+0,L-CEBM stage 2 (seed 42),38,-43.08953,-29.31579
+0,L-CEBM stage 2 (seed 42),39,-42.82235,-30.01753
+0,L-CEBM stage 2 (seed 42),40,-41.88741,-23.50888
+0,L-CEBM stage 2 (seed 42),41,-40.33361,-32.95444
+0,L-CEBM stage 2 (seed 42),42,-40.28079,-37.18078
+0,L-CEBM stage 2 (seed 42),43,-40.96914,-23.80104
+0,L-CEBM stage 2 (seed 42),44,-38.02562,-23.46377
+0,L-CEBM stage 2 (seed 42),45,-39.72485,-31.03222
+0,L-CEBM stage 2 (seed 42),46,-42.34343,-43.82240
+0,L-CEBM stage 2 (seed 42),47,-41.85117,-26.08270
+0,L-CEBM stage 2 (seed 42),48,-42.42550,-35.51716
+0,L-CEBM stage 2 (seed 42),49,-30.63808,-25.54780
+0,L-CEBM stage 2 (seed 42),50,-40.17455,-31.16211
+0,L-CEBM stage 2 (seed 42),51,-42.63080,-30.91957
+0,L-CEBM stage 2 (seed 42),52,-38.60290,-27.03224
+0,L-CEBM stage 2 (seed 42),53,-43.61674,-40.26933
+0,L-CEBM stage 2 (seed 42),54,-34.12067,-29.16246
+0,L-CEBM stage 2 (seed 42),55,-32.68239,-24.44338
+0,L-CEBM stage 2 (seed 42),56,-46.62694,-36.00140
+0,L-CEBM stage 2 (seed 42),57,-37.78403,-33.90693
+0,L-CEBM stage 2 (seed 42),58,-36.58103,-33.40942
+0,L-CEBM stage 2 (seed 42),59,-32.41471,-28.52162
+0,L-CEBM stage 2 (seed 42),60,-41.41777,-30.12113
+0,L-CEBM stage 2 (seed 42),61,-41.59893,-28.03147
+0,L-CEBM stage 2 (seed 42),62,-34.15056,-26.63085
+0,L-CEBM stage 2 (seed 42),63,-34.82939,-30.28704
+0,L-CEBM stage 2 (seed 42),64,-38.89324,-28.65353
+0,L-CEBM stage 2 (seed 42),65,-38.42221,-28.00996
+0,L-CEBM stage 2 (seed 42),66,-28.92350,-24.42440
+0,L-CEBM stage 2 (seed 42),67,-39.77552,-27.76834
+0,L-CEBM stage 2 (seed 42),68,-38.71829,-28.50352
+0,L-CEBM stage 2 (seed 42),69,-38.31783,-28.97572
+0,L-CEBM stage 2 (seed 42),70,-47.77645,-42.58067
+0,L-CEBM stage 2 (seed 42),71,-46.69102,-28.13869
+0,L-CEBM stage 2 (seed 42),72,-34.79898,-25.93959
+0,L-CEBM stage 2 (seed 42),73,-44.76158,-34.38558
+0,L-CEBM stage 2 (seed 42),74,-29.52126,-26.29209
+0,L-CEBM stage 2 (seed 42),75,-36.14649,-27.44201
+0,L-CEBM stage 2 (seed 42),76,-28.36142,-25.83276
+0,L-CEBM stage 2 (seed 42),77,-42.25420,-22.61249
+0,L-CEBM stage 2 (seed 42),78,-46.42557,-25.01042
+0,L-CEBM stage 2 (seed 42),79,-32.80663,-23.24132
+0,L-CEBM stage 2 (seed 42),80,-41.21368,-29.02442
+0,L-CEBM stage 2 (seed 42),81,-50.88273,-33.77991
+0,L-CEBM stage 2 (seed 42),82,-40.17221,-27.92327
+0,L-CEBM stage 2 (seed 42),83,-48.08227,-29.19609
+0,L-CEBM stage 2 (seed 42),84,-41.48889,-24.15896
+0,L-CEBM stage 2 (seed 42),85,-31.81585,-18.26503
+0,L-CEBM stage 2 (seed 42),86,-48.54755,-39.94633
+0,L-CEBM stage 2 (seed 42),87,-37.87387,-26.53085
+0,L-CEBM stage 2 (seed 42),88,-46.52096,-31.99869
+0,L-CEBM stage 2 (seed 42),89,-42.15318,-35.02538
+0,L-CEBM stage 2 (seed 42),90,-39.95743,-24.83372
+0,L-CEBM stage 2 (seed 42),91,-36.38781,-33.50853
+0,L-CEBM stage 2 (seed 42),92,-37.43006,-32.39155
+0,L-CEBM stage 2 (seed 42),93,-39.32309,-20.65121
+0,L-CEBM stage 2 (seed 42),94,-39.55623,-27.47464
+0,L-CEBM stage 2 (seed 42),95,-42.40550,-31.47884
+0,L-CEBM stage 2 (seed 42),96,-33.72602,-23.77833
+0,L-CEBM stage 2 (seed 42),97,-42.85549,-38.71426
+0,L-CEBM stage 2 (seed 42),98,-41.37207,-24.42525
+0,L-CEBM stage 2 (seed 42),99,-38.50778,-32.21047
+0,L-CEBM stage 2 (seed 42),100,-38.19806,-25.80924
+0,L-CEBM stage 2 (seed 42),101,-41.45607,-22.08871
+0,L-CEBM stage 2 (seed 42),102,-39.70527,-31.88644
+0,L-CEBM stage 2 (seed 42),103,-36.72480,-26.40961
+0,L-CEBM stage 2 (seed 42),104,-31.96470,-25.52353
+0,L-CEBM stage 2 (seed 42),105,-35.37102,-23.51421
+0,L-CEBM stage 2 (seed 42),106,-37.80613,-23.73507
+0,L-CEBM stage 2 (seed 42),107,-41.79304,-23.78615
+0,L-CEBM stage 2 (seed 42),108,-39.35440,-27.10450
+0,L-CEBM stage 2 (seed 42),109,-45.77814,-34.32407
+0,L-CEBM stage 2 (seed 42),110,-35.16037,-22.68992
+0,L-CEBM stage 2 (seed 42),111,-36.10023,-40.05948
+0,L-CEBM stage 2 (seed 42),112,-40.10556,-28.76406
+0,L-CEBM stage 2 (seed 42),113,-42.91357,-25.12727
+0,L-CEBM stage 2 (seed 42),114,-41.50483,-26.81881
+0,L-CEBM stage 2 (seed 42),115,-30.19670,-26.45059
+0,L-CEBM stage 2 (seed 42),116,-40.69820,-29.30135
+0,L-CEBM stage 2 (seed 42),117,-48.51446,-30.27101
+0,L-CEBM stage 2 (seed 42),118,-40.62296,-32.63097
+0,L-CEBM stage 2 (seed 42),119,-38.44484,-28.86977
+0,L-CEBM stage 2 (seed 42),120,-40.27137,-29.99052
+0,L-CEBM stage 2 (seed 42),121,-32.76841,-28.43850
+0,L-CEBM stage 2 (seed 42),122,-38.14603,-33.93318
+0,L-CEBM stage 2 (seed 42),123,-43.17881,-23.14397
+0,L-CEBM stage 2 (seed 42),124,-38.12722,-22.71261
+0,L-CEBM stage 2 (seed 42),125,-30.72960,-23.89012
+0,L-CEBM stage 2 (seed 42),126,-40.40913,-29.84441
+0,L-CEBM stage 2 (seed 42),127,-39.97297,-28.65494
+4,L-CEBM stage 2 (seed 42),0,-18.98694,-11.41005
+4,L-CEBM stage 2 (seed 42),1,-16.78000,-9.15801
+4,L-CEBM stage 2 (seed 42),2,-25.72616,-16.92177
+4,L-CEBM stage 2 (seed 42),3,-19.59174,-20.12702
+4,L-CEBM stage 2 (seed 42),4,-5.62306,-3.88827
+4,L-CEBM stage 2 (seed 42),5,-14.32030,0.38386
+4,L-CEBM stage 2 (seed 42),6,-16.25979,-12.96293
+4,L-CEBM stage 2 (seed 42),7,-19.62682,-17.47396
+4,L-CEBM stage 2 (seed 42),8,-31.23768,-16.49659
+4,L-CEBM stage 2 (seed 42),9,-6.18571,-7.42433
+4,L-CEBM stage 2 (seed 42),10,-22.54903,-8.31635
+4,L-CEBM stage 2 (seed 42),11,-18.30918,-6.35174
+4,L-CEBM stage 2 (seed 42),12,-19.17215,-7.71493
+4,L-CEBM stage 2 (seed 42),13,-16.49663,-26.55699
+4,L-CEBM stage 2 (seed 42),14,-8.21065,-6.88395
+4,L-CEBM stage 2 (seed 42),15,-21.80219,-4.16451
+4,L-CEBM stage 2 (seed 42),16,-27.12981,-6.58328
+4,L-CEBM stage 2 (seed 42),17,-17.46917,-20.15642
+4,L-CEBM stage 2 (seed 42),18,-1.69216,-0.95398
+4,L-CEBM stage 2 (seed 42),19,-22.39102,-7.37242
+4,L-CEBM stage 2 (seed 42),20,-15.07611,-11.84855
+4,L-CEBM stage 2 (seed 42),21,-24.05605,-28.30670
+4,L-CEBM stage 2 (seed 42),22,-23.51213,-12.91906
+4,L-CEBM stage 2 (seed 42),23,-30.74512,-9.96416
+4,L-CEBM stage 2 (seed 42),24,-21.90145,-26.47341
+4,L-CEBM stage 2 (seed 42),25,-24.22933,-7.27788
+4,L-CEBM stage 2 (seed 42),26,-24.92511,-14.10838
+4,L-CEBM stage 2 (seed 42),27,-20.54817,-4.40419
+4,L-CEBM stage 2 (seed 42),28,-29.50293,-16.35770
+4,L-CEBM stage 2 (seed 42),29,-19.66630,-19.09328
+4,L-CEBM stage 2 (seed 42),30,-10.59984,-0.82780
+4,L-CEBM stage 2 (seed 42),31,-22.58332,-2.53529
+4,L-CEBM stage 2 (seed 42),32,-19.51951,-22.39805
+4,L-CEBM stage 2 (seed 42),33,-9.72323,-22.84449
+4,L-CEBM stage 2 (seed 42),34,-10.77866,-4.53108
+4,L-CEBM stage 2 (seed 42),35,-25.06560,-14.37854
+4,L-CEBM stage 2 (seed 42),36,-28.86392,-3.92202
+4,L-CEBM stage 2 (seed 42),37,-25.42254,-20.82821
+4,L-CEBM stage 2 (seed 42),38,-10.15980,-1.31195
+4,L-CEBM stage 2 (seed 42),39,-24.61824,-19.61570
+4,L-CEBM stage 2 (seed 42),40,-27.82742,-18.84124
+4,L-CEBM stage 2 (seed 42),41,-0.11692,-13.77427
+4,L-CEBM stage 2 (seed 42),42,-13.21663,1.34899
+4,L-CEBM stage 2 (seed 42),43,-17.63991,-20.87164
+4,L-CEBM stage 2 (seed 42),44,-10.45422,-10.65883
+4,L-CEBM stage 2 (seed 42),45,-17.43093,-21.61751
+4,L-CEBM stage 2 (seed 42),46,-12.80683,-19.83391
+4,L-CEBM stage 2 (seed 42),47,-12.61307,-7.36584
+4,L-CEBM stage 2 (seed 42),48,-13.59525,-6.43882
+4,L-CEBM stage 2 (seed 42),49,-23.02716,-8.91397
+4,L-CEBM stage 2 (seed 42),50,-24.02931,-29.22939
+4,L-CEBM stage 2 (seed 42),51,-17.65940,-27.25033
+4,L-CEBM stage 2 (seed 42),52,-9.42224,-8.62133
+4,L-CEBM stage 2 (seed 42),53,0.68144,-2.66570
+4,L-CEBM stage 2 (seed 42),54,-15.56242,-12.81721
+4,L-CEBM stage 2 (seed 42),55,-13.28364,3.88630
+4,L-CEBM stage 2 (seed 42),56,-10.38831,-7.27172
+4,L-CEBM stage 2 (seed 42),57,-26.66442,-13.61690
+4,L-CEBM stage 2 (seed 42),58,-17.39911,-14.98257
+4,L-CEBM stage 2 (seed 42),59,-24.50080,-15.61367
+4,L-CEBM stage 2 (seed 42),60,-16.79414,-8.40999
+4,L-CEBM stage 2 (seed 42),61,-12.71375,-8.65687
+4,L-CEBM stage 2 (seed 42),62,-23.37732,-3.24408
+4,L-CEBM stage 2 (seed 42),63,-22.64097,-0.66726
+4,L-CEBM stage 2 (seed 42),64,-7.32373,0.16702
+4,L-CEBM stage 2 (seed 42),65,-20.76349,-19.40557
+4,L-CEBM stage 2 (seed 42),66,-15.36939,-1.81782
+4,L-CEBM stage 2 (seed 42),67,-16.65616,-10.03896
+4,L-CEBM stage 2 (seed 42),68,-11.41478,-4.32573
+4,L-CEBM stage 2 (seed 42),69,-19.30753,-26.72229
+4,L-CEBM stage 2 (seed 42),70,-17.64100,-18.85696
+4,L-CEBM stage 2 (seed 42),71,-12.76124,-4.43026
+4,L-CEBM stage 2 (seed 42),72,-6.99137,-2.18930
+4,L-CEBM stage 2 (seed 42),73,-19.81963,-0.77310
+4,L-CEBM stage 2 (seed 42),74,-16.26108,-11.81832
+4,L-CEBM stage 2 (seed 42),75,-6.19395,-6.77617
+4,L-CEBM stage 2 (seed 42),76,-28.77592,-4.37300
+4,L-CEBM stage 2 (seed 42),77,-23.01927,-3.71622
+4,L-CEBM stage 2 (seed 42),78,-20.86095,-14.65866
+4,L-CEBM stage 2 (seed 42),79,-10.77764,-5.80959
+4,L-CEBM stage 2 (seed 42),80,-18.04867,-4.65935
+4,L-CEBM stage 2 (seed 42),81,-17.46626,-0.61701
+4,L-CEBM stage 2 (seed 42),82,-18.75163,-8.19994
+4,L-CEBM stage 2 (seed 42),83,-12.98353,-23.85753
+4,L-CEBM stage 2 (seed 42),84,-30.95316,-26.56116
+4,L-CEBM stage 2 (seed 42),85,-19.35427,-13.07884
+4,L-CEBM stage 2 (seed 42),86,-15.29737,-4.68337
+4,L-CEBM stage 2 (seed 42),87,-13.73128,-7.85981
+4,L-CEBM stage 2 (seed 42),88,-22.55412,-14.88531
+4,L-CEBM stage 2 (seed 42),89,-8.44818,-3.22316
+4,L-CEBM stage 2 (seed 42),90,-27.31639,-5.64838
+4,L-CEBM stage 2 (seed 42),91,-11.54918,-0.36158
+4,L-CEBM stage 2 (seed 42),92,-9.56618,-0.38451
+4,L-CEBM stage 2 (seed 42),93,-8.26166,-4.28649
+4,L-CEBM stage 2 (seed 42),94,-6.61963,-14.98220
+4,L-CEBM stage 2 (seed 42),95,-14.61572,-4.45919
+4,L-CEBM stage 2 (seed 42),96,-17.81132,-8.91308
+4,L-CEBM stage 2 (seed 42),97,-17.17870,-18.32378
+4,L-CEBM stage 2 (seed 42),98,-31.23702,-14.82055
+4,L-CEBM stage 2 (seed 42),99,-16.53687,-6.94107
+4,L-CEBM stage 2 (seed 42),100,-25.70920,-10.83688
+4,L-CEBM stage 2 (seed 42),101,-25.56968,-18.31493
+4,L-CEBM stage 2 (seed 42),102,-16.21303,-8.79275
+4,L-CEBM stage 2 (seed 42),103,-23.20147,-0.53139
+4,L-CEBM stage 2 (seed 42),104,-23.02312,-15.88899
+4,L-CEBM stage 2 (seed 42),105,-12.47334,-10.91809
+4,L-CEBM stage 2 (seed 42),106,-29.08517,-25.55624
+4,L-CEBM stage 2 (seed 42),107,-7.81847,-9.50599
+4,L-CEBM stage 2 (seed 42),108,-16.08208,-12.05814
+4,L-CEBM stage 2 (seed 42),109,-10.01449,-13.59712
+4,L-CEBM stage 2 (seed 42),110,-7.87945,-9.40932
+4,L-CEBM stage 2 (seed 42),111,-8.75430,-1.02905
+4,L-CEBM stage 2 (seed 42),112,-15.80179,-3.43081
+4,L-CEBM stage 2 (seed 42),113,-19.50215,-17.13784
+4,L-CEBM stage 2 (seed 42),114,-14.84602,-1.00801
+4,L-CEBM stage 2 (seed 42),115,-24.59924,-9.00529
+4,L-CEBM stage 2 (seed 42),116,-12.40060,-9.32051
+4,L-CEBM stage 2 (seed 42),117,-26.18125,-1.53724
+4,L-CEBM stage 2 (seed 42),118,-20.77454,-17.18994
+4,L-CEBM stage 2 (seed 42),119,-10.33316,-12.83036
+4,L-CEBM stage 2 (seed 42),120,-8.13795,-8.32232
+4,L-CEBM stage 2 (seed 42),121,-24.04959,-15.99310
+4,L-CEBM stage 2 (seed 42),122,-16.29355,-13.85864
+4,L-CEBM stage 2 (seed 42),123,-7.17191,-7.13917
+4,L-CEBM stage 2 (seed 42),124,-13.40824,-3.56455
+4,L-CEBM stage 2 (seed 42),125,-16.83693,-19.43784
+4,L-CEBM stage 2 (seed 42),126,-14.96962,-13.77612
+4,L-CEBM stage 2 (seed 42),127,-16.15055,-13.34156
+1,L-CEBM stage 2 (seed 42),0,-31.65096,-22.89496
+1,L-CEBM stage 2 (seed 42),1,-23.84541,-14.10129
+1,L-CEBM stage 2 (seed 42),2,-29.71246,-23.15504
+1,L-CEBM stage 2 (seed 42),3,-42.72546,-19.75287
+1,L-CEBM stage 2 (seed 42),4,-34.18662,-18.11300
+1,L-CEBM stage 2 (seed 42),5,-30.94054,-22.56512
+1,L-CEBM stage 2 (seed 42),6,-24.60714,-21.84324
+1,L-CEBM stage 2 (seed 42),7,-31.77813,-20.80585
+1,L-CEBM stage 2 (seed 42),8,-28.91587,-14.32763
+1,L-CEBM stage 2 (seed 42),9,-28.70674,-19.28311
+1,L-CEBM stage 2 (seed 42),10,-33.44186,-21.64925
+1,L-CEBM stage 2 (seed 42),11,-34.65495,-16.80261
+1,L-CEBM stage 2 (seed 42),12,-32.89118,-16.88903
+1,L-CEBM stage 2 (seed 42),13,-35.42366,-19.75150
+1,L-CEBM stage 2 (seed 42),14,-23.61391,-23.94267
+1,L-CEBM stage 2 (seed 42),15,-17.88443,-14.09171
+1,L-CEBM stage 2 (seed 42),16,-26.86898,-15.67025
+1,L-CEBM stage 2 (seed 42),17,-30.96292,-19.70945
+1,L-CEBM stage 2 (seed 42),18,-24.41132,-18.86108
+1,L-CEBM stage 2 (seed 42),19,-19.39762,-21.18965
+1,L-CEBM stage 2 (seed 42),20,-18.21733,-18.65818
+1,L-CEBM stage 2 (seed 42),21,-28.47337,-14.39768
+1,L-CEBM stage 2 (seed 42),22,-20.86258,-19.27793
+1,L-CEBM stage 2 (seed 42),23,-36.82671,-24.09151
+1,L-CEBM stage 2 (seed 42),24,-24.45782,-17.31154
+1,L-CEBM stage 2 (seed 42),25,-29.94667,-14.87519
+1,L-CEBM stage 2 (seed 42),26,-36.75995,-24.33332
+1,L-CEBM stage 2 (seed 42),27,-39.14150,-30.99666
+1,L-CEBM stage 2 (seed 42),28,-21.49641,-13.87211
+1,L-CEBM stage 2 (seed 42),29,-19.82833,-16.04852
+1,L-CEBM stage 2 (seed 42),30,-28.50621,-18.99314
+1,L-CEBM stage 2 (seed 42),31,-24.15031,-21.62338
+1,L-CEBM stage 2 (seed 42),32,-27.57394,-14.64442
+1,L-CEBM stage 2 (seed 42),33,-31.51697,-18.17894
+1,L-CEBM stage 2 (seed 42),34,-24.01691,-16.21377
+1,L-CEBM stage 2 (seed 42),35,-29.00653,-24.37929
+1,L-CEBM stage 2 (seed 42),36,-28.80661,-25.77531
+1,L-CEBM stage 2 (seed 42),37,-38.41535,-20.78449
+1,L-CEBM stage 2 (seed 42),38,-36.49801,-17.47660
+1,L-CEBM stage 2 (seed 42),39,-32.18784,-19.72713
+1,L-CEBM stage 2 (seed 42),40,-32.37598,-20.05449
+1,L-CEBM stage 2 (seed 42),41,-40.53561,-29.91941
+1,L-CEBM stage 2 (seed 42),42,-35.03123,-17.94468
+1,L-CEBM stage 2 (seed 42),43,-35.34050,-20.35757
+1,L-CEBM stage 2 (seed 42),44,-26.59905,-19.57990
+1,L-CEBM stage 2 (seed 42),45,-27.46062,-18.84544
+1,L-CEBM stage 2 (seed 42),46,-31.83023,-29.57379
+1,L-CEBM stage 2 (seed 42),47,-39.20303,-21.08371
+1,L-CEBM stage 2 (seed 42),48,-22.18481,-21.85859
+1,L-CEBM stage 2 (seed 42),49,-35.45232,-39.35458
+1,L-CEBM stage 2 (seed 42),50,-20.82337,-15.79756
+1,L-CEBM stage 2 (seed 42),51,-33.33730,-25.09091
+1,L-CEBM stage 2 (seed 42),52,-26.42005,-16.35503
+1,L-CEBM stage 2 (seed 42),53,-36.78657,-26.67222
+1,L-CEBM stage 2 (seed 42),54,-33.96275,-19.34478
+1,L-CEBM stage 2 (seed 42),55,-33.86462,-24.95253
+1,L-CEBM stage 2 (seed 42),56,-28.14013,-15.01130
+1,L-CEBM stage 2 (seed 42),57,-35.43326,-33.96173
+1,L-CEBM stage 2 (seed 42),58,-31.43059,-22.17252
+1,L-CEBM stage 2 (seed 42),59,-38.55455,-23.73621
+1,L-CEBM stage 2 (seed 42),60,-16.49400,-18.04060
+1,L-CEBM stage 2 (seed 42),61,-32.22549,-26.74077
+1,L-CEBM stage 2 (seed 42),62,-30.10116,-18.28135
+1,L-CEBM stage 2 (seed 42),63,-39.32361,-11.87662
+1,L-CEBM stage 2 (seed 42),64,-33.62948,-23.88932
+1,L-CEBM stage 2 (seed 42),65,-35.26036,-19.16160
+1,L-CEBM stage 2 (seed 42),66,-31.35394,-23.47330
+1,L-CEBM stage 2 (seed 42),67,-34.45222,-31.11119
+1,L-CEBM stage 2 (seed 42),68,-33.30620,-17.76916
+1,L-CEBM stage 2 (seed 42),69,-31.28796,-17.41527
+1,L-CEBM stage 2 (seed 42),70,-32.60584,-19.72799
+1,L-CEBM stage 2 (seed 42),71,-35.72263,-20.08436
+1,L-CEBM stage 2 (seed 42),72,-30.62753,-18.22365
+1,L-CEBM stage 2 (seed 42),73,-33.59572,-20.96553
+1,L-CEBM stage 2 (seed 42),74,-31.25933,-23.92867
+1,L-CEBM stage 2 (seed 42),75,-32.62819,-21.49228
+1,L-CEBM stage 2 (seed 42),76,-18.63579,-24.01184
+1,L-CEBM stage 2 (seed 42),77,-23.53731,-24.18201
+1,L-CEBM stage 2 (seed 42),78,-27.19879,-26.47904
+1,L-CEBM stage 2 (seed 42),79,-32.33961,-20.73528
+1,L-CEBM stage 2 (seed 42),80,-30.73042,-18.37153
+1,L-CEBM stage 2 (seed 42),81,-32.79314,-26.79393
+1,L-CEBM stage 2 (seed 42),82,-34.34615,-17.27124
+1,L-CEBM stage 2 (seed 42),83,-38.50393,-37.64851
+1,L-CEBM stage 2 (seed 42),84,-32.23876,-22.69760
+1,L-CEBM stage 2 (seed 42),85,-32.16202,-12.54241
+1,L-CEBM stage 2 (seed 42),86,-16.23115,-20.67235
+1,L-CEBM stage 2 (seed 42),87,-31.39463,-15.32275
+1,L-CEBM stage 2 (seed 42),88,-37.87095,-27.14033
+1,L-CEBM stage 2 (seed 42),89,-35.32043,-30.95682
+1,L-CEBM stage 2 (seed 42),90,-31.77504,-20.21597
+1,L-CEBM stage 2 (seed 42),91,-37.66344,-26.35698
+1,L-CEBM stage 2 (seed 42),92,-29.70754,-19.21700
+1,L-CEBM stage 2 (seed 42),93,-29.51218,-18.27741
+1,L-CEBM stage 2 (seed 42),94,-27.86263,-27.75949
+1,L-CEBM stage 2 (seed 42),95,-38.00274,-22.04167
+1,L-CEBM stage 2 (seed 42),96,-30.00073,-16.95497
+1,L-CEBM stage 2 (seed 42),97,-27.65973,-28.26618
+1,L-CEBM stage 2 (seed 42),98,-30.39650,-25.36815
+1,L-CEBM stage 2 (seed 42),99,-32.57148,-19.31242
+1,L-CEBM stage 2 (seed 42),100,-15.62770,-16.25847
+1,L-CEBM stage 2 (seed 42),101,-28.13792,-20.29855
+1,L-CEBM stage 2 (seed 42),102,-26.14768,-15.33015
+1,L-CEBM stage 2 (seed 42),103,-37.31490,-24.20236
+1,L-CEBM stage 2 (seed 42),104,-34.52040,-18.70854
+1,L-CEBM stage 2 (seed 42),105,-30.69622,-26.57049
+1,L-CEBM stage 2 (seed 42),106,-27.40408,-22.86808
+1,L-CEBM stage 2 (seed 42),107,-26.62360,-16.49173
+1,L-CEBM stage 2 (seed 42),108,-33.83202,-34.57890
+1,L-CEBM stage 2 (seed 42),109,-21.98284,-17.44313
+1,L-CEBM stage 2 (seed 42),110,-16.54858,-16.52555
+1,L-CEBM stage 2 (seed 42),111,-32.34530,-40.22706
+1,L-CEBM stage 2 (seed 42),112,-41.46748,-40.02256
+1,L-CEBM stage 2 (seed 42),113,-34.56031,-26.77265
+1,L-CEBM stage 2 (seed 42),114,-36.26268,-29.30497
+1,L-CEBM stage 2 (seed 42),115,-34.39474,-17.29879
+1,L-CEBM stage 2 (seed 42),116,-20.22077,-13.61768
+1,L-CEBM stage 2 (seed 42),117,-26.41290,-24.81787
+1,L-CEBM stage 2 (seed 42),118,-36.03280,-23.68610
+1,L-CEBM stage 2 (seed 42),119,-22.03786,-17.52570
+1,L-CEBM stage 2 (seed 42),120,-21.59735,-18.46856
+1,L-CEBM stage 2 (seed 42),121,-22.96143,-13.52361
+1,L-CEBM stage 2 (seed 42),122,-21.04047,-22.34882
+1,L-CEBM stage 2 (seed 42),123,-23.50517,-17.06878
+1,L-CEBM stage 2 (seed 42),124,-28.41595,-16.85378
+1,L-CEBM stage 2 (seed 42),125,-30.86326,-27.28970
+1,L-CEBM stage 2 (seed 42),126,-35.39014,-15.41113
+1,L-CEBM stage 2 (seed 42),127,-30.63313,-24.99156
+0,OpenDrift reference,0,-43.44349,-35.02981
+0,OpenDrift reference,1,-42.43933,-22.99331
+0,OpenDrift reference,2,-40.06982,-33.96640
+0,OpenDrift reference,3,-46.59142,-33.83968
+0,OpenDrift reference,4,-41.84403,-37.93922
+0,OpenDrift reference,5,-31.70128,-29.29857
+0,OpenDrift reference,6,-39.51800,-34.27160
+0,OpenDrift reference,7,-35.67611,-29.37036
+0,OpenDrift reference,8,-38.32321,-26.85129
+0,OpenDrift reference,9,-42.07647,-24.34463
+0,OpenDrift reference,10,-42.67010,-21.25536
+0,OpenDrift reference,11,-40.15761,-37.87358
+0,OpenDrift reference,12,-42.78632,-27.21513
+0,OpenDrift reference,13,-39.65678,-25.78979
+0,OpenDrift reference,14,-39.64676,-28.87090
+0,OpenDrift reference,15,-38.53139,-29.72635
+0,OpenDrift reference,16,-46.58807,-28.68585
+0,OpenDrift reference,17,-36.06907,-27.75351
+0,OpenDrift reference,18,-41.77881,-24.91610
+0,OpenDrift reference,19,-34.90940,-25.33381
+0,OpenDrift reference,20,-28.17711,-19.97414
+0,OpenDrift reference,21,-42.28632,-25.96349
+0,OpenDrift reference,22,-38.47287,-34.37552
+0,OpenDrift reference,23,-35.03482,-25.62436
+0,OpenDrift reference,24,-46.14243,-35.91422
+0,OpenDrift reference,25,-30.86936,-25.80432
+0,OpenDrift reference,26,-39.96865,-25.29012
+0,OpenDrift reference,27,-37.98040,-25.18757
+0,OpenDrift reference,28,-42.25205,-35.10276
+0,OpenDrift reference,29,-44.37825,-30.44024
+0,OpenDrift reference,30,-37.26386,-30.58562
+0,OpenDrift reference,31,-40.43102,-25.80177
+4,OpenDrift reference,0,-28.99284,-7.27186
+4,OpenDrift reference,1,-18.06174,-8.37651
+4,OpenDrift reference,2,-20.07906,-18.37188
+4,OpenDrift reference,3,-28.66623,-27.08433
+4,OpenDrift reference,4,-24.55725,-31.14867
+4,OpenDrift reference,5,-5.99460,-8.08574
+4,OpenDrift reference,6,-21.04971,-14.81210
+4,OpenDrift reference,7,-14.10145,-3.02109
+4,OpenDrift reference,8,-15.11638,-0.17689
+4,OpenDrift reference,9,-19.13681,-1.18813
+4,OpenDrift reference,10,-11.46266,-25.43598
+4,OpenDrift reference,11,-26.03077,-10.01150
+4,OpenDrift reference,12,-19.43335,-14.47467
+4,OpenDrift reference,13,-16.52975,-1.04826
+4,OpenDrift reference,14,-15.59920,-19.49456
+4,OpenDrift reference,15,-18.55125,-2.72693
+4,OpenDrift reference,16,-25.37253,-14.15388
+4,OpenDrift reference,17,-13.64035,-3.16203
+4,OpenDrift reference,18,-15.26005,-16.90423
+4,OpenDrift reference,19,-7.88578,-3.04506
+4,OpenDrift reference,20,-19.17524,-10.17226
+4,OpenDrift reference,21,-20.56104,-11.96207
+4,OpenDrift reference,22,-6.81823,-13.30341
+4,OpenDrift reference,23,-30.98092,-19.52352
+4,OpenDrift reference,24,-1.90651,-9.15710
+4,OpenDrift reference,25,-15.43297,-5.34324
+4,OpenDrift reference,26,-11.49523,-12.48327
+4,OpenDrift reference,27,-26.80846,-9.89856
+4,OpenDrift reference,28,-24.26990,-18.46371
+4,OpenDrift reference,29,-15.81304,-7.72986
+4,OpenDrift reference,30,-17.86127,-4.98439
+4,OpenDrift reference,31,-6.82575,-7.96687
+1,OpenDrift reference,0,-36.98304,-26.56049
+1,OpenDrift reference,1,-34.31236,-11.31214
+1,OpenDrift reference,2,-31.95628,-26.51542
+1,OpenDrift reference,3,-39.22116,-28.44245
+1,OpenDrift reference,4,-32.94356,-35.89361
+1,OpenDrift reference,5,-19.02709,-24.37376
+1,OpenDrift reference,6,-31.40742,-26.72952
+1,OpenDrift reference,7,-26.12798,-20.94282
+1,OpenDrift reference,8,-28.28912,-18.06957
+1,OpenDrift reference,9,-33.45477,-14.02612
+1,OpenDrift reference,10,-32.32191,-12.83207
+1,OpenDrift reference,11,-30.18587,-36.23062
+1,OpenDrift reference,12,-32.70761,-21.31175
+1,OpenDrift reference,13,-29.74410,-17.81549
+1,OpenDrift reference,14,-31.27271,-19.13000
+1,OpenDrift reference,15,-27.81807,-24.85106
+1,OpenDrift reference,16,-38.85804,-19.75874
+1,OpenDrift reference,17,-26.07443,-19.68482
+1,OpenDrift reference,18,-31.17733,-18.08876
+1,OpenDrift reference,19,-22.89589,-18.81622
+1,OpenDrift reference,20,-14.28396,-11.48987
+1,OpenDrift reference,21,-33.72501,-16.43946
+1,OpenDrift reference,22,-29.93653,-27.70513
+1,OpenDrift reference,23,-23.12346,-19.30211
+1,OpenDrift reference,24,-38.54679,-31.39290
+1,OpenDrift reference,25,-18.50249,-18.40456
+1,OpenDrift reference,26,-29.03794,-18.66787
+1,OpenDrift reference,27,-27.58129,-17.23861
+1,OpenDrift reference,28,-35.25781,-27.09368
+1,OpenDrift reference,29,-36.30617,-23.35065
+1,OpenDrift reference,30,-28.35856,-21.54823
+1,OpenDrift reference,31,-32.55450,-14.27755

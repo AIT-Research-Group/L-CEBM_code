@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sar-drift-lbebm"
+version = "0.1.0"
+description = "Physics-guided Transformer + latent-belief EBM prototype for probabilistic maritime SAR drift forecasting."
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.1",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "PyYAML>=6.0",
+  "matplotlib>=3.7",
+  "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+# OpenDrift is optional. Install it only when generating or replaying
+# physics-based Leeway ensembles from local environmental forcing files.
+opendrift = ["opendrift>=1.14"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

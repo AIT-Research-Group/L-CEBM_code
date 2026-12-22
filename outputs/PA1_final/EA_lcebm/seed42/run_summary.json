@@ -1,0 +1,10 @@
+{
+  "exp": "EA_lcebm",
+  "seed": 42,
+  "variant": "lb_ebm_full",
+  "baseline_mode": "leeway_data",
+  "stage1_seconds": 165.6,
+  "stage1_best_epoch": 98,
+  "stage2_seconds": 100.5,
+  "stage2_best_epoch": 24
+}

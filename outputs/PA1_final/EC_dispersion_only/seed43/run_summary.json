@@ -1,0 +1,8 @@
+{
+  "exp": "EC_dispersion_only",
+  "seed": 43,
+  "variant": "lb_ebm_full",
+  "baseline_mode": "leeway_data",
+  "stage2_seconds": 96.9,
+  "stage2_best_epoch": 15
+}

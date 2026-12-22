@@ -1,0 +1,7 @@
+method,containment_at_300km2,containment_at_500km2
+Reference ensemble,0.771146,0.900017
+B2 Leeway,0.780083,0.883226
+B3 Deterministic,0.788632,0.887346
+Gaussian latent,0.787129,0.921317
+L-CEBM stage 1,0.793484,0.901311
+L-CEBM stage 2,0.805022,0.907884

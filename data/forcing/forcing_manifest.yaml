@@ -1,0 +1,33 @@
+forcing:
+  current:
+    path: current.nc
+    source: HYCOM GLBy0.08 expt_93.0 uv3z
+    variables:
+      u: water_u
+      v: water_v
+    opendrift_mapping:
+      x_sea_water_velocity: water_u
+      y_sea_water_velocity: water_v
+    spatial_domain:
+      lon_min: 105
+      lon_max: 110
+      lat_min: 8
+      lat_max: 13
+
+  wind:
+    path: wind.nc
+    source: ERA5 hourly 10m wind
+    variables:
+      u: u10
+      v: v10
+    opendrift_mapping:
+      x_wind: u10
+      y_wind: v10
+
+  wave:
+    path: wave.nc
+    source: PacIOOS WaveWatch III global wave model
+    variables:
+      significant_wave_height: Thgt
+      mean_wave_direction: Tdir
+      mean_wave_period: Tper

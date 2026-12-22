@@ -1,0 +1,5 @@
+method,mean_abs_POC80_minus_reference,mean_abs_relative_A80_error
+L-CEBM stage 2,0.06,0.213
+B2 Leeway baseline,0.153,0.544
+B3 Deterministic Transformer,0.159,0.567
+Gaussian latent,0.082,0.246

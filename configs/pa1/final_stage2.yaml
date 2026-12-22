@@ -1,0 +1,5 @@
+# FINAL stage-2 settings chosen on VAL on 04/12/2026 (README_PA1: tuning rules) = T5
+loss:
+  lambda_soft_poc: 2.0
+  lambda_cover_radius: 3.0
+  cover_radius_oversize_weight: 0.02

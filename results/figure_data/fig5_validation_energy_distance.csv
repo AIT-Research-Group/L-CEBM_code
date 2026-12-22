@@ -1,0 +1,961 @@
+method,seed,epoch,stage,val_L_ED_km
+L-CEBM,seed42,1,1,32.029822
+L-CEBM,seed42,2,1,30.793432
+L-CEBM,seed42,3,1,30.374980
+L-CEBM,seed42,4,1,29.601891
+L-CEBM,seed42,5,1,28.756298
+L-CEBM,seed42,6,1,27.758609
+L-CEBM,seed42,7,1,26.194951
+L-CEBM,seed42,8,1,23.472894
+L-CEBM,seed42,9,1,21.710657
+L-CEBM,seed42,10,1,18.938846
+L-CEBM,seed42,11,1,17.831241
+L-CEBM,seed42,12,1,15.190501
+L-CEBM,seed42,13,1,17.611614
+L-CEBM,seed42,14,1,14.314943
+L-CEBM,seed42,15,1,11.083752
+L-CEBM,seed42,16,1,12.499362
+L-CEBM,seed42,17,1,12.522884
+L-CEBM,seed42,18,1,9.497484
+L-CEBM,seed42,19,1,8.858885
+L-CEBM,seed42,20,1,8.999051
+L-CEBM,seed42,21,1,9.191232
+L-CEBM,seed42,22,1,10.929732
+L-CEBM,seed42,23,1,9.044245
+L-CEBM,seed42,24,1,8.826530
+L-CEBM,seed42,25,1,10.690242
+L-CEBM,seed42,26,1,10.325025
+L-CEBM,seed42,27,1,7.998799
+L-CEBM,seed42,28,1,7.424859
+L-CEBM,seed42,29,1,6.517932
+L-CEBM,seed42,30,1,8.056939
+L-CEBM,seed42,31,1,9.772129
+L-CEBM,seed42,32,1,7.733549
+L-CEBM,seed42,33,1,8.959855
+L-CEBM,seed42,34,1,12.129091
+L-CEBM,seed42,35,1,9.253820
+L-CEBM,seed42,36,1,7.492986
+L-CEBM,seed42,37,1,6.902891
+L-CEBM,seed42,38,1,7.627843
+L-CEBM,seed42,39,1,7.861738
+L-CEBM,seed42,40,1,5.896436
+L-CEBM,seed42,41,1,7.552776
+L-CEBM,seed42,42,1,6.793072
+L-CEBM,seed42,43,1,9.637055
+L-CEBM,seed42,44,1,10.444405
+L-CEBM,seed42,45,1,8.306255
+L-CEBM,seed42,46,1,7.624354
+L-CEBM,seed42,47,1,8.166454
+L-CEBM,seed42,48,1,6.737589
+L-CEBM,seed42,49,1,8.805342
+L-CEBM,seed42,50,1,8.785886
+L-CEBM,seed42,51,1,7.668394
+L-CEBM,seed42,52,1,6.143595
+L-CEBM,seed42,53,1,7.486546
+L-CEBM,seed42,54,1,7.238207
+L-CEBM,seed42,55,1,8.271236
+L-CEBM,seed42,56,1,6.904437
+L-CEBM,seed42,57,1,10.869373
+L-CEBM,seed42,58,1,6.360504
+L-CEBM,seed42,59,1,9.745425
+L-CEBM,seed42,60,1,5.971602
+L-CEBM,seed42,61,1,6.001714
+L-CEBM,seed42,62,1,7.052234
+L-CEBM,seed42,63,1,7.638659
+L-CEBM,seed42,64,1,7.572239
+L-CEBM,seed42,65,1,7.509256
+L-CEBM,seed42,66,1,7.680542
+L-CEBM,seed42,67,1,7.250665
+L-CEBM,seed42,68,1,8.796543
+L-CEBM,seed42,69,1,6.949711
+L-CEBM,seed42,70,1,8.689981
+L-CEBM,seed42,71,1,8.862489
+L-CEBM,seed42,72,1,7.394104
+L-CEBM,seed42,73,1,6.229836
+L-CEBM,seed42,74,1,7.232268
+L-CEBM,seed42,75,1,7.783116
+L-CEBM,seed42,76,1,6.476396
+L-CEBM,seed42,77,1,5.593721
+L-CEBM,seed42,78,1,7.668051
+L-CEBM,seed42,79,1,5.788052
+L-CEBM,seed42,80,1,5.856787
+L-CEBM,seed42,81,1,6.365198
+L-CEBM,seed42,82,1,7.789424
+L-CEBM,seed42,83,1,7.853937
+L-CEBM,seed42,84,1,7.565854
+L-CEBM,seed42,85,1,7.283920
+L-CEBM,seed42,86,1,5.913843
+L-CEBM,seed42,87,1,6.187723
+L-CEBM,seed42,88,1,6.925788
+L-CEBM,seed42,89,1,6.364107
+L-CEBM,seed42,90,1,6.501359
+L-CEBM,seed42,91,1,7.633566
+L-CEBM,seed42,92,1,6.912801
+L-CEBM,seed42,93,1,8.016538
+L-CEBM,seed42,94,1,5.953814
+L-CEBM,seed42,95,1,7.593516
+L-CEBM,seed42,96,1,6.751272
+L-CEBM,seed42,97,1,8.851440
+L-CEBM,seed42,98,1,4.811832
+L-CEBM,seed42,99,1,5.754064
+L-CEBM,seed42,100,1,6.857555
+L-CEBM,seed42,101,2,5.646478
+L-CEBM,seed42,102,2,5.133723
+L-CEBM,seed42,103,2,6.415509
+L-CEBM,seed42,104,2,5.989167
+L-CEBM,seed42,105,2,6.547998
+L-CEBM,seed42,106,2,6.046064
+L-CEBM,seed42,107,2,6.565439
+L-CEBM,seed42,108,2,5.540418
+L-CEBM,seed42,109,2,6.705363
+L-CEBM,seed42,110,2,6.191302
+L-CEBM,seed42,111,2,5.928649
+L-CEBM,seed42,112,2,7.274905
+L-CEBM,seed42,113,2,5.238750
+L-CEBM,seed42,114,2,6.408179
+L-CEBM,seed42,115,2,5.714453
+L-CEBM,seed42,116,2,6.634833
+L-CEBM,seed42,117,2,5.458054
+L-CEBM,seed42,118,2,4.882367
+L-CEBM,seed42,119,2,4.617228
+L-CEBM,seed42,120,2,5.508703
+L-CEBM,seed42,121,2,5.737119
+L-CEBM,seed42,122,2,6.317913
+L-CEBM,seed42,123,2,6.024189
+L-CEBM,seed42,124,2,5.067045
+L-CEBM,seed42,125,2,4.609193
+L-CEBM,seed42,126,2,5.623555
+L-CEBM,seed42,127,2,7.062000
+L-CEBM,seed42,128,2,5.080052
+L-CEBM,seed42,129,2,5.537434
+L-CEBM,seed42,130,2,5.532758
+L-CEBM,seed42,131,2,5.001747
+L-CEBM,seed42,132,2,5.064192
+L-CEBM,seed42,133,2,5.690535
+L-CEBM,seed42,134,2,8.097830
+L-CEBM,seed42,135,2,6.363682
+L-CEBM,seed42,136,2,6.744808
+L-CEBM,seed42,137,2,6.363898
+L-CEBM,seed42,138,2,6.559903
+L-CEBM,seed42,139,2,7.086792
+L-CEBM,seed42,140,2,5.323607
+L-CEBM,seed42,141,2,5.556916
+L-CEBM,seed42,142,2,6.061456
+L-CEBM,seed42,143,2,7.608376
+L-CEBM,seed42,144,2,5.982108
+L-CEBM,seed42,145,2,4.523287
+L-CEBM,seed42,146,2,6.335536
+L-CEBM,seed42,147,2,5.307944
+L-CEBM,seed42,148,2,6.021277
+L-CEBM,seed42,149,2,6.954057
+L-CEBM,seed42,150,2,5.451995
+L-CEBM,seed42,151,2,4.377271
+L-CEBM,seed42,152,2,5.215411
+L-CEBM,seed42,153,2,6.990793
+L-CEBM,seed42,154,2,6.685833
+L-CEBM,seed42,155,2,6.068365
+L-CEBM,seed42,156,2,5.505342
+L-CEBM,seed42,157,2,5.794824
+L-CEBM,seed42,158,2,6.547349
+L-CEBM,seed42,159,2,5.621263
+L-CEBM,seed42,160,2,6.301924
+L-CEBM,seed43,1,1,31.545904
+L-CEBM,seed43,2,1,30.336267
+L-CEBM,seed43,3,1,29.819373
+L-CEBM,seed43,4,1,28.637560
+L-CEBM,seed43,5,1,27.914627
+L-CEBM,seed43,6,1,26.198104
+L-CEBM,seed43,7,1,25.742206
+L-CEBM,seed43,8,1,23.825300
+L-CEBM,seed43,9,1,21.911597
+L-CEBM,seed43,10,1,19.827959
+L-CEBM,seed43,11,1,16.572226
+L-CEBM,seed43,12,1,14.643934
+L-CEBM,seed43,13,1,15.811974
+L-CEBM,seed43,14,1,11.300971
+L-CEBM,seed43,15,1,12.577519
+L-CEBM,seed43,16,1,15.521464
+L-CEBM,seed43,17,1,10.181738
+L-CEBM,seed43,18,1,9.910736
+L-CEBM,seed43,19,1,11.071065
+L-CEBM,seed43,20,1,10.083799
+L-CEBM,seed43,21,1,8.087747
+L-CEBM,seed43,22,1,8.271926
+L-CEBM,seed43,23,1,8.611461
+L-CEBM,seed43,24,1,8.450098
+L-CEBM,seed43,25,1,8.690293
+L-CEBM,seed43,26,1,9.655087
+L-CEBM,seed43,27,1,9.442804
+L-CEBM,seed43,28,1,6.669289
+L-CEBM,seed43,29,1,6.751366
+L-CEBM,seed43,30,1,7.343645
+L-CEBM,seed43,31,1,10.162142
+L-CEBM,seed43,32,1,8.159527
+L-CEBM,seed43,33,1,9.979960
+L-CEBM,seed43,34,1,7.929849
+L-CEBM,seed43,35,1,8.302583
+L-CEBM,seed43,36,1,8.096384
+L-CEBM,seed43,37,1,6.604778
+L-CEBM,seed43,38,1,7.965566
+L-CEBM,seed43,39,1,8.300956
+L-CEBM,seed43,40,1,10.487079
+L-CEBM,seed43,41,1,7.732571
+L-CEBM,seed43,42,1,6.531880
+L-CEBM,seed43,43,1,7.686102
+L-CEBM,seed43,44,1,10.206142
+L-CEBM,seed43,45,1,8.406737
+L-CEBM,seed43,46,1,6.197528
+L-CEBM,seed43,47,1,7.680483
+L-CEBM,seed43,48,1,7.788772
+L-CEBM,seed43,49,1,7.840349
+L-CEBM,seed43,50,1,6.401490
+L-CEBM,seed43,51,1,8.027277
+L-CEBM,seed43,52,1,7.542273
+L-CEBM,seed43,53,1,6.659724
+L-CEBM,seed43,54,1,6.830425
+L-CEBM,seed43,55,1,7.018838
+L-CEBM,seed43,56,1,7.807476
+L-CEBM,seed43,57,1,8.122567
+L-CEBM,seed43,58,1,6.863294
+L-CEBM,seed43,59,1,8.096951
+L-CEBM,seed43,60,1,6.840247
+L-CEBM,seed43,61,1,9.254015
+L-CEBM,seed43,62,1,8.581551
+L-CEBM,seed43,63,1,7.912092
+L-CEBM,seed43,64,1,6.551680
+L-CEBM,seed43,65,1,6.740858
+L-CEBM,seed43,66,1,7.741679
+L-CEBM,seed43,67,1,7.210570
+L-CEBM,seed43,68,1,7.011115
+L-CEBM,seed43,69,1,9.146535
+L-CEBM,seed43,70,1,7.562811
+L-CEBM,seed43,71,1,7.406968
+L-CEBM,seed43,72,1,7.327285
+L-CEBM,seed43,73,1,6.148159
+L-CEBM,seed43,74,1,6.510548
+L-CEBM,seed43,75,1,8.604368
+L-CEBM,seed43,76,1,9.701896
+L-CEBM,seed43,77,1,5.226455
+L-CEBM,seed43,78,1,5.770817
+L-CEBM,seed43,79,1,7.009505
+L-CEBM,seed43,80,1,6.005893
+L-CEBM,seed43,81,1,6.977626
+L-CEBM,seed43,82,1,6.579544
+L-CEBM,seed43,83,1,7.164437
+L-CEBM,seed43,84,1,8.376614
+L-CEBM,seed43,85,1,6.993630
+L-CEBM,seed43,86,1,5.983293
+L-CEBM,seed43,87,1,6.141890
+L-CEBM,seed43,88,1,5.983334
+L-CEBM,seed43,89,1,5.664839
+L-CEBM,seed43,90,1,7.305540
+L-CEBM,seed43,91,1,5.937554
+L-CEBM,seed43,92,1,9.009235
+L-CEBM,seed43,93,1,8.365295
+L-CEBM,seed43,94,1,5.203709
+L-CEBM,seed43,95,1,7.371566
+L-CEBM,seed43,96,1,7.180291
+L-CEBM,seed43,97,1,6.625265
+L-CEBM,seed43,98,1,7.220342
+L-CEBM,seed43,99,1,5.737245
+L-CEBM,seed43,100,1,4.906091
+L-CEBM,seed43,101,2,5.091917
+L-CEBM,seed43,102,2,5.063112
+L-CEBM,seed43,103,2,6.354546
+L-CEBM,seed43,104,2,5.255801
+L-CEBM,seed43,105,2,8.121860
+L-CEBM,seed43,106,2,6.294692
+L-CEBM,seed43,107,2,7.739025
+L-CEBM,seed43,108,2,5.416005
+L-CEBM,seed43,109,2,7.000285
+L-CEBM,seed43,110,2,6.099463
+L-CEBM,seed43,111,2,8.773570
+L-CEBM,seed43,112,2,6.198476
+L-CEBM,seed43,113,2,4.432235
+L-CEBM,seed43,114,2,6.828097
+L-CEBM,seed43,115,2,5.186768
+L-CEBM,seed43,116,2,5.383634
+L-CEBM,seed43,117,2,5.069988
+L-CEBM,seed43,118,2,5.770202
+L-CEBM,seed43,119,2,6.544356
+L-CEBM,seed43,120,2,4.811575
+L-CEBM,seed43,121,2,6.633959
+L-CEBM,seed43,122,2,5.649430
+L-CEBM,seed43,123,2,5.903907
+L-CEBM,seed43,124,2,6.625527
+L-CEBM,seed43,125,2,5.472820
+L-CEBM,seed43,126,2,5.489543
+L-CEBM,seed43,127,2,6.367800
+L-CEBM,seed43,128,2,7.000106
+L-CEBM,seed43,129,2,5.492273
+L-CEBM,seed43,130,2,5.439818
+L-CEBM,seed43,131,2,6.038882
+L-CEBM,seed43,132,2,7.032514
+L-CEBM,seed43,133,2,6.024156
+L-CEBM,seed43,134,2,6.398402
+L-CEBM,seed43,135,2,5.694364
+L-CEBM,seed43,136,2,7.287038
+L-CEBM,seed43,137,2,5.184962
+L-CEBM,seed43,138,2,7.354068
+L-CEBM,seed43,139,2,4.938034
+L-CEBM,seed43,140,2,5.250944
+L-CEBM,seed43,141,2,5.925185
+L-CEBM,seed43,142,2,4.209346
+L-CEBM,seed43,143,2,4.939487
+L-CEBM,seed43,144,2,7.614940
+L-CEBM,seed43,145,2,6.300098
+L-CEBM,seed43,146,2,6.069388
+L-CEBM,seed43,147,2,7.044608
+L-CEBM,seed43,148,2,6.175186
+L-CEBM,seed43,149,2,4.560675
+L-CEBM,seed43,150,2,5.452271
+L-CEBM,seed43,151,2,5.943364
+L-CEBM,seed43,152,2,7.307670
+L-CEBM,seed43,153,2,7.141057
+L-CEBM,seed43,154,2,5.417784
+L-CEBM,seed43,155,2,5.501113
+L-CEBM,seed43,156,2,5.515487
+L-CEBM,seed43,157,2,6.884919
+L-CEBM,seed43,158,2,6.492034
+L-CEBM,seed43,159,2,10.048530
+L-CEBM,seed43,160,2,6.886040
+L-CEBM,seed44,1,1,31.807279
+L-CEBM,seed44,2,1,30.507945
+L-CEBM,seed44,3,1,29.930831
+L-CEBM,seed44,4,1,29.108754
+L-CEBM,seed44,5,1,28.442428
+L-CEBM,seed44,6,1,27.175655
+L-CEBM,seed44,7,1,25.013006
+L-CEBM,seed44,8,1,23.869447
+L-CEBM,seed44,9,1,22.019200
+L-CEBM,seed44,10,1,20.625589
+L-CEBM,seed44,11,1,18.802287
+L-CEBM,seed44,12,1,17.760849
+L-CEBM,seed44,13,1,16.960721
+L-CEBM,seed44,14,1,15.306007
+L-CEBM,seed44,15,1,12.232198
+L-CEBM,seed44,16,1,11.045681
+L-CEBM,seed44,17,1,11.869585
+L-CEBM,seed44,18,1,8.851308
+L-CEBM,seed44,19,1,9.016207
+L-CEBM,seed44,20,1,7.779442
+L-CEBM,seed44,21,1,10.082339
+L-CEBM,seed44,22,1,7.589647
+L-CEBM,seed44,23,1,8.185583
+L-CEBM,seed44,24,1,8.321624
+L-CEBM,seed44,25,1,9.070504
+L-CEBM,seed44,26,1,10.103644
+L-CEBM,seed44,27,1,7.974137
+L-CEBM,seed44,28,1,6.922064
+L-CEBM,seed44,29,1,7.955959
+L-CEBM,seed44,30,1,7.629985
+L-CEBM,seed44,31,1,10.768179
+L-CEBM,seed44,32,1,7.959086
+L-CEBM,seed44,33,1,6.725898
+L-CEBM,seed44,34,1,9.068013
+L-CEBM,seed44,35,1,8.085770
+L-CEBM,seed44,36,1,10.028599
+L-CEBM,seed44,37,1,6.928036
+L-CEBM,seed44,38,1,9.281564
+L-CEBM,seed44,39,1,8.914021
+L-CEBM,seed44,40,1,6.624601
+L-CEBM,seed44,41,1,11.601910
+L-CEBM,seed44,42,1,6.719803
+L-CEBM,seed44,43,1,8.141617
+L-CEBM,seed44,44,1,6.818348
+L-CEBM,seed44,45,1,8.329873
+L-CEBM,seed44,46,1,6.665109
+L-CEBM,seed44,47,1,6.267323
+L-CEBM,seed44,48,1,7.586613
+L-CEBM,seed44,49,1,8.734233
+L-CEBM,seed44,50,1,6.987801
+L-CEBM,seed44,51,1,7.985352
+L-CEBM,seed44,52,1,6.635782
+L-CEBM,seed44,53,1,5.960192
+L-CEBM,seed44,54,1,7.539021
+L-CEBM,seed44,55,1,10.949545
+L-CEBM,seed44,56,1,7.522800
+L-CEBM,seed44,57,1,7.138649
+L-CEBM,seed44,58,1,8.220658
+L-CEBM,seed44,59,1,6.781803
+L-CEBM,seed44,60,1,6.177805
+L-CEBM,seed44,61,1,7.072655
+L-CEBM,seed44,62,1,9.713901
+L-CEBM,seed44,63,1,5.094256
+L-CEBM,seed44,64,1,7.949438
+L-CEBM,seed44,65,1,7.011405
+L-CEBM,seed44,66,1,6.551665
+L-CEBM,seed44,67,1,8.080381
+L-CEBM,seed44,68,1,5.802800
+L-CEBM,seed44,69,1,5.037636
+L-CEBM,seed44,70,1,6.371508
+L-CEBM,seed44,71,1,5.271711
+L-CEBM,seed44,72,1,6.038997
+L-CEBM,seed44,73,1,5.784869
+L-CEBM,seed44,74,1,6.225410
+L-CEBM,seed44,75,1,6.425696
+L-CEBM,seed44,76,1,6.308898
+L-CEBM,seed44,77,1,6.538228
+L-CEBM,seed44,78,1,6.454610
+L-CEBM,seed44,79,1,9.396009
+L-CEBM,seed44,80,1,7.256952
+L-CEBM,seed44,81,1,7.104761
+L-CEBM,seed44,82,1,8.640992
+L-CEBM,seed44,83,1,6.458189
+L-CEBM,seed44,84,1,7.193350
+L-CEBM,seed44,85,1,6.264912
+L-CEBM,seed44,86,1,7.708707
+L-CEBM,seed44,87,1,5.650010
+L-CEBM,seed44,88,1,7.433612
+L-CEBM,seed44,89,1,7.675712
+L-CEBM,seed44,90,1,7.321920
+L-CEBM,seed44,91,1,5.541431
+L-CEBM,seed44,92,1,7.392584
+L-CEBM,seed44,93,1,5.476706
+L-CEBM,seed44,94,1,5.691343
+L-CEBM,seed44,95,1,6.285923
+L-CEBM,seed44,96,1,5.402538
+L-CEBM,seed44,97,1,6.621242
+L-CEBM,seed44,98,1,6.441152
+L-CEBM,seed44,99,1,6.933873
+L-CEBM,seed44,100,1,6.333052
+L-CEBM,seed44,101,2,6.766939
+L-CEBM,seed44,102,2,6.069536
+L-CEBM,seed44,103,2,7.532928
+L-CEBM,seed44,104,2,5.079131
+L-CEBM,seed44,105,2,5.731138
+L-CEBM,seed44,106,2,6.410594
+L-CEBM,seed44,107,2,6.097697
+L-CEBM,seed44,108,2,6.196567
+L-CEBM,seed44,109,2,6.702958
+L-CEBM,seed44,110,2,5.194236
+L-CEBM,seed44,111,2,6.230499
+L-CEBM,seed44,112,2,5.460484
+L-CEBM,seed44,113,2,6.042332
+L-CEBM,seed44,114,2,4.545403
+L-CEBM,seed44,115,2,6.804395
+L-CEBM,seed44,116,2,6.684241
+L-CEBM,seed44,117,2,7.921592
+L-CEBM,seed44,118,2,6.679423
+L-CEBM,seed44,119,2,6.957614
+L-CEBM,seed44,120,2,6.308331
+L-CEBM,seed44,121,2,5.726656
+L-CEBM,seed44,122,2,6.054271
+L-CEBM,seed44,123,2,6.431436
+L-CEBM,seed44,124,2,7.564794
+L-CEBM,seed44,125,2,4.618994
+L-CEBM,seed44,126,2,8.561304
+L-CEBM,seed44,127,2,7.240133
+L-CEBM,seed44,128,2,8.476922
+L-CEBM,seed44,129,2,6.918110
+L-CEBM,seed44,130,2,6.233433
+L-CEBM,seed44,131,2,6.684756
+L-CEBM,seed44,132,2,8.263923
+L-CEBM,seed44,133,2,6.361379
+L-CEBM,seed44,134,2,5.464573
+L-CEBM,seed44,135,2,4.902077
+L-CEBM,seed44,136,2,6.108651
+L-CEBM,seed44,137,2,4.298188
+L-CEBM,seed44,138,2,7.101094
+L-CEBM,seed44,139,2,5.428534
+L-CEBM,seed44,140,2,6.042316
+L-CEBM,seed44,141,2,6.471789
+L-CEBM,seed44,142,2,6.235308
+L-CEBM,seed44,143,2,6.250167
+L-CEBM,seed44,144,2,6.847752
+L-CEBM,seed44,145,2,7.810670
+L-CEBM,seed44,146,2,5.726985
+L-CEBM,seed44,147,2,5.022107
+L-CEBM,seed44,148,2,5.963646
+L-CEBM,seed44,149,2,6.549068
+L-CEBM,seed44,150,2,5.490492
+L-CEBM,seed44,151,2,6.997838
+L-CEBM,seed44,152,2,6.711454
+L-CEBM,seed44,153,2,6.223360
+L-CEBM,seed44,154,2,6.532238
+L-CEBM,seed44,155,2,7.062868
+L-CEBM,seed44,156,2,5.314978
+L-CEBM,seed44,157,2,5.612000
+L-CEBM,seed44,158,2,5.951491
+L-CEBM,seed44,159,2,5.531407
+L-CEBM,seed44,160,2,5.905074
+Gaussian latent,seed42,1,1,27.718987
+Gaussian latent,seed42,2,1,21.114830
+Gaussian latent,seed42,3,1,16.067899
+Gaussian latent,seed42,4,1,13.879306
+Gaussian latent,seed42,5,1,10.636105
+Gaussian latent,seed42,6,1,8.981800
+Gaussian latent,seed42,7,1,8.584313
+Gaussian latent,seed42,8,1,7.447761
+Gaussian latent,seed42,9,1,8.037933
+Gaussian latent,seed42,10,1,7.666464
+Gaussian latent,seed42,11,1,6.421509
+Gaussian latent,seed42,12,1,6.350243
+Gaussian latent,seed42,13,1,7.195056
+Gaussian latent,seed42,14,1,6.861720
+Gaussian latent,seed42,15,1,7.106206
+Gaussian latent,seed42,16,1,8.743366
+Gaussian latent,seed42,17,1,7.115843
+Gaussian latent,seed42,18,1,9.052427
+Gaussian latent,seed42,19,1,5.930350
+Gaussian latent,seed42,20,1,7.643748
+Gaussian latent,seed42,21,1,7.647767
+Gaussian latent,seed42,22,1,8.414385
+Gaussian latent,seed42,23,1,6.085914
+Gaussian latent,seed42,24,1,7.385619
+Gaussian latent,seed42,25,1,5.696357
+Gaussian latent,seed42,26,1,7.648407
+Gaussian latent,seed42,27,1,6.218065
+Gaussian latent,seed42,28,1,7.950123
+Gaussian latent,seed42,29,1,8.695990
+Gaussian latent,seed42,30,1,6.770603
+Gaussian latent,seed42,31,1,6.438040
+Gaussian latent,seed42,32,1,5.573614
+Gaussian latent,seed42,33,1,8.422407
+Gaussian latent,seed42,34,1,7.544136
+Gaussian latent,seed42,35,1,6.899135
+Gaussian latent,seed42,36,1,9.643696
+Gaussian latent,seed42,37,1,5.994030
+Gaussian latent,seed42,38,1,6.818544
+Gaussian latent,seed42,39,1,8.219591
+Gaussian latent,seed42,40,1,6.601570
+Gaussian latent,seed42,41,1,6.355926
+Gaussian latent,seed42,42,1,6.873756
+Gaussian latent,seed42,43,1,6.591784
+Gaussian latent,seed42,44,1,5.701296
+Gaussian latent,seed42,45,1,6.805430
+Gaussian latent,seed42,46,1,5.348720
+Gaussian latent,seed42,47,1,8.015883
+Gaussian latent,seed42,48,1,4.642080
+Gaussian latent,seed42,49,1,5.685717
+Gaussian latent,seed42,50,1,6.358787
+Gaussian latent,seed42,51,1,6.539520
+Gaussian latent,seed42,52,1,5.753935
+Gaussian latent,seed42,53,1,7.462087
+Gaussian latent,seed42,54,1,6.693792
+Gaussian latent,seed42,55,1,8.166489
+Gaussian latent,seed42,56,1,7.126305
+Gaussian latent,seed42,57,1,6.594139
+Gaussian latent,seed42,58,1,5.896404
+Gaussian latent,seed42,59,1,6.202652
+Gaussian latent,seed42,60,1,6.120592
+Gaussian latent,seed42,61,1,4.740379
+Gaussian latent,seed42,62,1,6.015841
+Gaussian latent,seed42,63,1,4.182902
+Gaussian latent,seed42,64,1,5.304406
+Gaussian latent,seed42,65,1,7.545707
+Gaussian latent,seed42,66,1,4.939698
+Gaussian latent,seed42,67,1,4.235605
+Gaussian latent,seed42,68,1,5.403977
+Gaussian latent,seed42,69,1,9.072208
+Gaussian latent,seed42,70,1,5.785642
+Gaussian latent,seed42,71,1,5.120500
+Gaussian latent,seed42,72,1,4.720022
+Gaussian latent,seed42,73,1,5.658743
+Gaussian latent,seed42,74,1,6.175554
+Gaussian latent,seed42,75,1,5.265586
+Gaussian latent,seed42,76,1,6.437700
+Gaussian latent,seed42,77,1,6.474336
+Gaussian latent,seed42,78,1,4.720598
+Gaussian latent,seed42,79,1,6.432145
+Gaussian latent,seed42,80,1,5.036407
+Gaussian latent,seed42,81,1,5.366744
+Gaussian latent,seed42,82,1,5.248876
+Gaussian latent,seed42,83,1,5.383833
+Gaussian latent,seed42,84,1,5.661962
+Gaussian latent,seed42,85,1,4.097283
+Gaussian latent,seed42,86,1,6.249568
+Gaussian latent,seed42,87,1,5.580112
+Gaussian latent,seed42,88,1,4.280471
+Gaussian latent,seed42,89,1,5.236657
+Gaussian latent,seed42,90,1,6.881707
+Gaussian latent,seed42,91,1,5.518817
+Gaussian latent,seed42,92,1,6.643262
+Gaussian latent,seed42,93,1,6.068317
+Gaussian latent,seed42,94,1,5.892600
+Gaussian latent,seed42,95,1,4.271510
+Gaussian latent,seed42,96,1,4.931687
+Gaussian latent,seed42,97,1,6.334745
+Gaussian latent,seed42,98,1,5.283666
+Gaussian latent,seed42,99,1,6.540700
+Gaussian latent,seed42,100,1,5.537746
+Gaussian latent,seed42,101,2,7.466510
+Gaussian latent,seed42,102,2,4.536436
+Gaussian latent,seed42,103,2,6.088082
+Gaussian latent,seed42,104,2,5.990960
+Gaussian latent,seed42,105,2,6.092481
+Gaussian latent,seed42,106,2,5.445757
+Gaussian latent,seed42,107,2,4.707154
+Gaussian latent,seed42,108,2,5.439952
+Gaussian latent,seed42,109,2,5.444151
+Gaussian latent,seed42,110,2,5.807068
+Gaussian latent,seed42,111,2,5.206735
+Gaussian latent,seed42,112,2,5.963337
+Gaussian latent,seed42,113,2,4.083966
+Gaussian latent,seed42,114,2,4.902931
+Gaussian latent,seed42,115,2,4.813196
+Gaussian latent,seed42,116,2,6.773665
+Gaussian latent,seed42,117,2,5.456389
+Gaussian latent,seed42,118,2,5.531766
+Gaussian latent,seed42,119,2,6.482455
+Gaussian latent,seed42,120,2,4.794626
+Gaussian latent,seed42,121,2,6.157345
+Gaussian latent,seed42,122,2,4.695284
+Gaussian latent,seed42,123,2,4.789809
+Gaussian latent,seed42,124,2,4.723844
+Gaussian latent,seed42,125,2,5.374743
+Gaussian latent,seed42,126,2,4.592799
+Gaussian latent,seed42,127,2,5.542196
+Gaussian latent,seed42,128,2,4.802553
+Gaussian latent,seed42,129,2,6.285095
+Gaussian latent,seed42,130,2,5.349734
+Gaussian latent,seed42,131,2,7.511335
+Gaussian latent,seed42,132,2,6.083566
+Gaussian latent,seed42,133,2,7.232717
+Gaussian latent,seed42,134,2,6.767886
+Gaussian latent,seed42,135,2,4.656597
+Gaussian latent,seed42,136,2,8.095074
+Gaussian latent,seed42,137,2,6.771528
+Gaussian latent,seed42,138,2,4.548645
+Gaussian latent,seed42,139,2,4.782920
+Gaussian latent,seed42,140,2,6.025627
+Gaussian latent,seed42,141,2,4.331164
+Gaussian latent,seed42,142,2,5.003162
+Gaussian latent,seed42,143,2,4.266294
+Gaussian latent,seed42,144,2,5.903597
+Gaussian latent,seed42,145,2,5.742012
+Gaussian latent,seed42,146,2,5.475764
+Gaussian latent,seed42,147,2,4.665774
+Gaussian latent,seed42,148,2,7.384784
+Gaussian latent,seed42,149,2,6.455689
+Gaussian latent,seed42,150,2,5.659961
+Gaussian latent,seed42,151,2,7.042996
+Gaussian latent,seed42,152,2,7.228496
+Gaussian latent,seed42,153,2,6.593784
+Gaussian latent,seed42,154,2,4.919621
+Gaussian latent,seed42,155,2,7.684392
+Gaussian latent,seed42,156,2,4.900467
+Gaussian latent,seed42,157,2,4.885099
+Gaussian latent,seed42,158,2,5.201695
+Gaussian latent,seed42,159,2,5.143504
+Gaussian latent,seed42,160,2,6.801259
+Gaussian latent,seed43,1,1,29.214141
+Gaussian latent,seed43,2,1,19.956707
+Gaussian latent,seed43,3,1,14.571851
+Gaussian latent,seed43,4,1,9.844513
+Gaussian latent,seed43,5,1,9.368404
+Gaussian latent,seed43,6,1,7.344804
+Gaussian latent,seed43,7,1,7.478002
+Gaussian latent,seed43,8,1,8.011839
+Gaussian latent,seed43,9,1,7.552557
+Gaussian latent,seed43,10,1,8.089719
+Gaussian latent,seed43,11,1,7.233217
+Gaussian latent,seed43,12,1,8.204777
+Gaussian latent,seed43,13,1,8.999813
+Gaussian latent,seed43,14,1,7.930808
+Gaussian latent,seed43,15,1,6.230152
+Gaussian latent,seed43,16,1,7.695063
+Gaussian latent,seed43,17,1,6.730989
+Gaussian latent,seed43,18,1,8.453347
+Gaussian latent,seed43,19,1,6.825113
+Gaussian latent,seed43,20,1,6.452216
+Gaussian latent,seed43,21,1,6.155784
+Gaussian latent,seed43,22,1,9.195761
+Gaussian latent,seed43,23,1,7.640227
+Gaussian latent,seed43,24,1,7.279741
+Gaussian latent,seed43,25,1,8.805470
+Gaussian latent,seed43,26,1,7.668324
+Gaussian latent,seed43,27,1,7.950149
+Gaussian latent,seed43,28,1,6.495521
+Gaussian latent,seed43,29,1,7.128192
+Gaussian latent,seed43,30,1,7.340473
+Gaussian latent,seed43,31,1,6.204136
+Gaussian latent,seed43,32,1,6.691945
+Gaussian latent,seed43,33,1,6.248372
+Gaussian latent,seed43,34,1,6.331722
+Gaussian latent,seed43,35,1,6.482668
+Gaussian latent,seed43,36,1,7.222798
+Gaussian latent,seed43,37,1,6.296981
+Gaussian latent,seed43,38,1,6.761351
+Gaussian latent,seed43,39,1,5.646026
+Gaussian latent,seed43,40,1,5.932764
+Gaussian latent,seed43,41,1,7.136584
+Gaussian latent,seed43,42,1,5.134830
+Gaussian latent,seed43,43,1,6.851645
+Gaussian latent,seed43,44,1,5.152005
+Gaussian latent,seed43,45,1,6.262424
+Gaussian latent,seed43,46,1,6.021602
+Gaussian latent,seed43,47,1,6.508908
+Gaussian latent,seed43,48,1,5.718341
+Gaussian latent,seed43,49,1,6.921949
+Gaussian latent,seed43,50,1,6.581292
+Gaussian latent,seed43,51,1,6.842403
+Gaussian latent,seed43,52,1,5.249830
+Gaussian latent,seed43,53,1,4.899998
+Gaussian latent,seed43,54,1,5.772576
+Gaussian latent,seed43,55,1,4.295456
+Gaussian latent,seed43,56,1,5.733370
+Gaussian latent,seed43,57,1,7.693459
+Gaussian latent,seed43,58,1,5.857676
+Gaussian latent,seed43,59,1,5.537434
+Gaussian latent,seed43,60,1,5.584778
+Gaussian latent,seed43,61,1,6.939395
+Gaussian latent,seed43,62,1,6.154076
+Gaussian latent,seed43,63,1,6.451877
+Gaussian latent,seed43,64,1,6.581997
+Gaussian latent,seed43,65,1,5.610206
+Gaussian latent,seed43,66,1,7.934514
+Gaussian latent,seed43,67,1,6.516068
+Gaussian latent,seed43,68,1,6.908997
+Gaussian latent,seed43,69,1,6.106736
+Gaussian latent,seed43,70,1,5.592773
+Gaussian latent,seed43,71,1,6.965717
+Gaussian latent,seed43,72,1,6.730376
+Gaussian latent,seed43,73,1,5.616170
+Gaussian latent,seed43,74,1,4.725081
+Gaussian latent,seed43,75,1,5.905343
+Gaussian latent,seed43,76,1,6.547173
+Gaussian latent,seed43,77,1,6.992840
+Gaussian latent,seed43,78,1,6.429046
+Gaussian latent,seed43,79,1,5.557401
+Gaussian latent,seed43,80,1,4.901155
+Gaussian latent,seed43,81,1,6.667870
+Gaussian latent,seed43,82,1,6.411783
+Gaussian latent,seed43,83,1,6.865697
+Gaussian latent,seed43,84,1,5.335075
+Gaussian latent,seed43,85,1,7.867157
+Gaussian latent,seed43,86,1,6.033433
+Gaussian latent,seed43,87,1,5.931586
+Gaussian latent,seed43,88,1,7.095431
+Gaussian latent,seed43,89,1,5.442788
+Gaussian latent,seed43,90,1,5.729465
+Gaussian latent,seed43,91,1,5.725286
+Gaussian latent,seed43,92,1,5.431668
+Gaussian latent,seed43,93,1,5.502126
+Gaussian latent,seed43,94,1,7.014398
+Gaussian latent,seed43,95,1,4.269430
+Gaussian latent,seed43,96,1,6.004316
+Gaussian latent,seed43,97,1,5.630829
+Gaussian latent,seed43,98,1,5.299268
+Gaussian latent,seed43,99,1,4.620137
+Gaussian latent,seed43,100,1,6.143003
+Gaussian latent,seed43,101,2,6.127489
+Gaussian latent,seed43,102,2,5.139899
+Gaussian latent,seed43,103,2,4.670274
+Gaussian latent,seed43,104,2,6.250025
+Gaussian latent,seed43,105,2,5.736916
+Gaussian latent,seed43,106,2,5.021684
+Gaussian latent,seed43,107,2,5.010600
+Gaussian latent,seed43,108,2,5.714790
+Gaussian latent,seed43,109,2,6.833544
+Gaussian latent,seed43,110,2,6.519868
+Gaussian latent,seed43,111,2,5.299069
+Gaussian latent,seed43,112,2,5.476821
+Gaussian latent,seed43,113,2,4.508372
+Gaussian latent,seed43,114,2,5.208763
+Gaussian latent,seed43,115,2,4.617733
+Gaussian latent,seed43,116,2,6.152961
+Gaussian latent,seed43,117,2,4.803096
+Gaussian latent,seed43,118,2,6.355565
+Gaussian latent,seed43,119,2,4.838155
+Gaussian latent,seed43,120,2,4.270057
+Gaussian latent,seed43,121,2,5.050429
+Gaussian latent,seed43,122,2,7.257053
+Gaussian latent,seed43,123,2,6.069934
+Gaussian latent,seed43,124,2,6.118827
+Gaussian latent,seed43,125,2,6.431723
+Gaussian latent,seed43,126,2,7.370653
+Gaussian latent,seed43,127,2,5.918124
+Gaussian latent,seed43,128,2,4.139522
+Gaussian latent,seed43,129,2,5.847923
+Gaussian latent,seed43,130,2,6.477691
+Gaussian latent,seed43,131,2,5.709777
+Gaussian latent,seed43,132,2,6.349753
+Gaussian latent,seed43,133,2,5.977668
+Gaussian latent,seed43,134,2,6.032116
+Gaussian latent,seed43,135,2,5.595873
+Gaussian latent,seed43,136,2,4.872769
+Gaussian latent,seed43,137,2,6.052539
+Gaussian latent,seed43,138,2,5.875402
+Gaussian latent,seed43,139,2,5.663749
+Gaussian latent,seed43,140,2,7.311339
+Gaussian latent,seed43,141,2,5.529223
+Gaussian latent,seed43,142,2,4.780091
+Gaussian latent,seed43,143,2,6.478066
+Gaussian latent,seed43,144,2,5.079805
+Gaussian latent,seed43,145,2,6.905162
+Gaussian latent,seed43,146,2,5.463002
+Gaussian latent,seed43,147,2,5.347514
+Gaussian latent,seed43,148,2,5.211564
+Gaussian latent,seed43,149,2,6.466198
+Gaussian latent,seed43,150,2,5.940319
+Gaussian latent,seed43,151,2,5.343715
+Gaussian latent,seed43,152,2,6.670692
+Gaussian latent,seed43,153,2,8.011847
+Gaussian latent,seed43,154,2,5.578146
+Gaussian latent,seed43,155,2,6.927675
+Gaussian latent,seed43,156,2,5.114573
+Gaussian latent,seed43,157,2,6.638013
+Gaussian latent,seed43,158,2,5.405493
+Gaussian latent,seed43,159,2,6.626826
+Gaussian latent,seed43,160,2,5.966863
+Gaussian latent,seed44,1,1,31.004999
+Gaussian latent,seed44,2,1,27.402556
+Gaussian latent,seed44,3,1,19.913566
+Gaussian latent,seed44,4,1,16.302470
+Gaussian latent,seed44,5,1,11.127054
+Gaussian latent,seed44,6,1,8.422769
+Gaussian latent,seed44,7,1,7.268570
+Gaussian latent,seed44,8,1,7.365198
+Gaussian latent,seed44,9,1,6.554548
+Gaussian latent,seed44,10,1,8.037726
+Gaussian latent,seed44,11,1,7.295715
+Gaussian latent,seed44,12,1,8.655089
+Gaussian latent,seed44,13,1,7.862579
+Gaussian latent,seed44,14,1,7.435578
+Gaussian latent,seed44,15,1,6.136269
+Gaussian latent,seed44,16,1,6.228600
+Gaussian latent,seed44,17,1,7.738018
+Gaussian latent,seed44,18,1,7.860354
+Gaussian latent,seed44,19,1,7.406917
+Gaussian latent,seed44,20,1,8.170876
+Gaussian latent,seed44,21,1,9.273366
+Gaussian latent,seed44,22,1,7.919873
+Gaussian latent,seed44,23,1,9.099829
+Gaussian latent,seed44,24,1,7.881919
+Gaussian latent,seed44,25,1,7.492629
+Gaussian latent,seed44,26,1,6.564355
+Gaussian latent,seed44,27,1,7.318663
+Gaussian latent,seed44,28,1,7.780997
+Gaussian latent,seed44,29,1,6.940104
+Gaussian latent,seed44,30,1,6.949844
+Gaussian latent,seed44,31,1,6.601216
+Gaussian latent,seed44,32,1,5.873998
+Gaussian latent,seed44,33,1,5.098312
+Gaussian latent,seed44,34,1,6.942270
+Gaussian latent,seed44,35,1,7.213062
+Gaussian latent,seed44,36,1,8.793681
+Gaussian latent,seed44,37,1,5.546350
+Gaussian latent,seed44,38,1,9.188680
+Gaussian latent,seed44,39,1,6.893545
+Gaussian latent,seed44,40,1,8.013318
+Gaussian latent,seed44,41,1,8.008363
+Gaussian latent,seed44,42,1,7.109826
+Gaussian latent,seed44,43,1,5.695417
+Gaussian latent,seed44,44,1,6.603629
+Gaussian latent,seed44,45,1,5.764225
+Gaussian latent,seed44,46,1,5.739400
+Gaussian latent,seed44,47,1,5.639738
+Gaussian latent,seed44,48,1,5.387328
+Gaussian latent,seed44,49,1,6.311505
+Gaussian latent,seed44,50,1,6.952294
+Gaussian latent,seed44,51,1,5.938229
+Gaussian latent,seed44,52,1,5.691271
+Gaussian latent,seed44,53,1,8.398154
+Gaussian latent,seed44,54,1,4.487417
+Gaussian latent,seed44,55,1,5.406934
+Gaussian latent,seed44,56,1,5.737676
+Gaussian latent,seed44,57,1,6.890277
+Gaussian latent,seed44,58,1,5.747061
+Gaussian latent,seed44,59,1,7.457773
+Gaussian latent,seed44,60,1,6.632892
+Gaussian latent,seed44,61,1,5.313897
+Gaussian latent,seed44,62,1,6.987473
+Gaussian latent,seed44,63,1,6.858779
+Gaussian latent,seed44,64,1,4.960862
+Gaussian latent,seed44,65,1,5.794728
+Gaussian latent,seed44,66,1,8.073296
+Gaussian latent,seed44,67,1,5.701068
+Gaussian latent,seed44,68,1,6.288607
+Gaussian latent,seed44,69,1,6.581476
+Gaussian latent,seed44,70,1,6.480270
+Gaussian latent,seed44,71,1,7.783264
+Gaussian latent,seed44,72,1,6.521361
+Gaussian latent,seed44,73,1,5.551609
+Gaussian latent,seed44,74,1,5.002507
+Gaussian latent,seed44,75,1,6.265229
+Gaussian latent,seed44,76,1,4.862459
+Gaussian latent,seed44,77,1,5.712991
+Gaussian latent,seed44,78,1,6.328843
+Gaussian latent,seed44,79,1,6.809331
+Gaussian latent,seed44,80,1,6.241192
+Gaussian latent,seed44,81,1,6.354304
+Gaussian latent,seed44,82,1,5.698620
+Gaussian latent,seed44,83,1,6.835680
+Gaussian latent,seed44,84,1,4.962791
+Gaussian latent,seed44,85,1,6.557575
+Gaussian latent,seed44,86,1,6.165547
+Gaussian latent,seed44,87,1,5.724671
+Gaussian latent,seed44,88,1,5.184553
+Gaussian latent,seed44,89,1,6.007828
+Gaussian latent,seed44,90,1,5.970948
+Gaussian latent,seed44,91,1,4.863147
+Gaussian latent,seed44,92,1,4.958660
+Gaussian latent,seed44,93,1,5.181177
+Gaussian latent,seed44,94,1,5.533065
+Gaussian latent,seed44,95,1,7.833421
+Gaussian latent,seed44,96,1,5.601281
+Gaussian latent,seed44,97,1,7.768622
+Gaussian latent,seed44,98,1,7.330502
+Gaussian latent,seed44,99,1,5.573785
+Gaussian latent,seed44,100,1,5.668984
+Gaussian latent,seed44,101,2,6.942735
+Gaussian latent,seed44,102,2,5.954241
+Gaussian latent,seed44,103,2,4.564797
+Gaussian latent,seed44,104,2,4.123947
+Gaussian latent,seed44,105,2,5.693264
+Gaussian latent,seed44,106,2,4.249654
+Gaussian latent,seed44,107,2,5.638556
+Gaussian latent,seed44,108,2,7.472157
+Gaussian latent,seed44,109,2,5.560794
+Gaussian latent,seed44,110,2,5.596141
+Gaussian latent,seed44,111,2,6.219422
+Gaussian latent,seed44,112,2,6.383583
+Gaussian latent,seed44,113,2,4.977788
+Gaussian latent,seed44,114,2,5.638615
+Gaussian latent,seed44,115,2,5.400596
+Gaussian latent,seed44,116,2,6.878025
+Gaussian latent,seed44,117,2,4.330863
+Gaussian latent,seed44,118,2,4.813240
+Gaussian latent,seed44,119,2,5.868349
+Gaussian latent,seed44,120,2,6.694908
+Gaussian latent,seed44,121,2,7.121829
+Gaussian latent,seed44,122,2,5.547506
+Gaussian latent,seed44,123,2,5.416540
+Gaussian latent,seed44,124,2,5.608581
+Gaussian latent,seed44,125,2,5.277960
+Gaussian latent,seed44,126,2,5.039470
+Gaussian latent,seed44,127,2,5.116988
+Gaussian latent,seed44,128,2,5.288079
+Gaussian latent,seed44,129,2,6.175413
+Gaussian latent,seed44,130,2,4.113783
+Gaussian latent,seed44,131,2,4.255303
+Gaussian latent,seed44,132,2,5.714824
+Gaussian latent,seed44,133,2,5.181890
+Gaussian latent,seed44,134,2,7.053634
+Gaussian latent,seed44,135,2,7.543279
+Gaussian latent,seed44,136,2,4.998891
+Gaussian latent,seed44,137,2,6.833371
+Gaussian latent,seed44,138,2,5.397233
+Gaussian latent,seed44,139,2,3.386476
+Gaussian latent,seed44,140,2,5.068331
+Gaussian latent,seed44,141,2,6.098841
+Gaussian latent,seed44,142,2,5.989240
+Gaussian latent,seed44,143,2,5.755013
+Gaussian latent,seed44,144,2,6.453527
+Gaussian latent,seed44,145,2,5.469223
+Gaussian latent,seed44,146,2,9.785815
+Gaussian latent,seed44,147,2,6.915191
+Gaussian latent,seed44,148,2,5.195938
+Gaussian latent,seed44,149,2,7.030165
+Gaussian latent,seed44,150,2,7.929350
+Gaussian latent,seed44,151,2,5.891578
+Gaussian latent,seed44,152,2,4.905398
+Gaussian latent,seed44,153,2,5.192210
+Gaussian latent,seed44,154,2,4.682729
+Gaussian latent,seed44,155,2,6.070492
+Gaussian latent,seed44,156,2,7.373060
+Gaussian latent,seed44,157,2,5.089599
+Gaussian latent,seed44,158,2,5.825290
+Gaussian latent,seed44,159,2,4.841273
+Gaussian latent,seed44,160,2,5.283748

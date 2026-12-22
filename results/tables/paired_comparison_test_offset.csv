@@ -1,0 +1,8 @@
+compared_with,metric,n_scenarios,LCEBM_lower_in,mean_LCEBM_km,mean_other_km,mean_difference_km,wilcoxon_p,sign_test_p
+B2 Leeway baseline,"centroid_offset_km (mean over seeds, per scenario)",9,6,0.636,1.231,0.595,0.129,0.508
+B3 Deterministic Transformer,"centroid_offset_km (mean over seeds, per scenario)",9,5,0.636,0.844,0.208,0.203,1.0
+Gaussian latent,"centroid_offset_km (mean over seeds, per scenario)",9,8,0.636,0.964,0.328,0.012,0.039
+No physics baseline,"centroid_offset_km (mean over seeds, per scenario)",9,9,0.636,1.632,0.996,0.004,0.004
+Dispersion head only,"centroid_offset_km (mean over seeds, per scenario)",9,5,0.636,0.707,0.071,0.57,1.0
+Containment losses only,"centroid_offset_km (mean over seeds, per scenario)",9,7,0.636,0.964,0.327,0.02,0.18
+L-CEBM stage 1,"centroid_offset_km (mean over seeds, per scenario)",9,8,0.636,0.934,0.298,0.008,0.039

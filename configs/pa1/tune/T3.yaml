@@ -1,0 +1,3 @@
+model:
+  spread_gain_xy_scale: 0.8
+  spread_gain_endpoint_scale: 6.0
